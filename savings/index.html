@@ -296,7 +296,7 @@ footer a{color:var(--pale)}
     if(saveY>0){
       set('save-out',gbp(Math.round(saveY),0)+' a year');
       set('save-sub','is what you could keep by self managing with Property Nudge.');
-      set('sum-out','That works out at about '+gbp(saveY/12,2)+' a month back in your pocket, while we keep track of your compliance dates.');
+      set('sum-out','That works out at about '+gbp(Math.round(saveY/12),0)+' a month back in your pocket, while we keep track of your compliance dates.');
     }else{
       set('save-out','Enter your figures');
       set('save-sub','Put in your monthly rent and your agent\'s fee to see the difference.');
