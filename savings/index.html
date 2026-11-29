@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self manage and keep the agent fee: savings calculator | Property Nudge</title>
+<meta name="description" content="Work out what full management costs you each year, compare it with Property Nudge from £9.99 to £14.99 per property, per month, and see how to move to self managing.">
+<link rel="canonical" href="https://propertynudge.uk/savings/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+:root{--ink:#0f1720;--navy:#111827;--ch:#3a3a40;--muted:#5b6170;--sky:#44A6E3;--deep:#1f78bd;--pale:#9FD0F2;--line:rgba(15,23,32,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:#fbfcfe;line-height:1.55;-webkit-font-smoothing:antialiased;text-align:center}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+section{padding:88px 0;position:relative;overflow:hidden}
+h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.05;margin:0}
+h1{font-size:clamp(2.6rem,6.4vw,4.6rem);margin-top:44px;font-weight:800}
+h2{font-size:clamp(2rem,4.4vw,3.1rem);margin-bottom:16px}
+h3{letter-spacing:-.01em}
+.grad{background:linear-gradient(100deg,#2f86c8 0%,#44A6E3 55%,#7cc4f0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--muted);margin:18px auto 0;max-width:580px;font-weight:400}
+/* top bar */
+.bar{position:sticky;top:0;z-index:10;background:rgba(251,252,254,.72);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;justify-content:space-between;align-items:center}
+.bar img{height:30px;width:auto;display:block}
+.bar a.mini{background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 20px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.bar a.mini:hover{background:var(--deep)}
+.topban{background:var(--ink);color:#fff;text-align:center;font-size:.9rem;padding:9px 16px;line-height:1.3}.topban a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}.topban a:hover{opacity:.85}@media(max-width:640px){.topban{font-size:.82rem;padding:8px 12px}}
+/* hero */
+.hero{padding:84px 0 96px;background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(68,166,227,.22),transparent 70%),linear-gradient(180deg,#eef6fc,#fbfcfe)}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:0}
+.o1{width:380px;height:380px;background:#9FD0F2;top:-80px;left:-120px}
+.o2{width:320px;height:320px;background:#44A6E3;opacity:.25;bottom:-120px;right:-80px}
+section>.wrap{position:relative;z-index:1}
+.logo{width:min(400px,78vw);height:auto;display:block;margin:0 auto;animation:rise .9s ease both}
+.hero h1,.hero .lead,.hero .btn{animation:rise .9s ease both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .btn{animation-delay:.24s}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:34px;background:linear-gradient(180deg,#4fb0ea,#2f8fd3);color:#fff;text-decoration:none;font-size:1.08rem;font-weight:600;padding:14px 34px;border-radius:999px;box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 8px 24px -8px rgba(47,134,200,.6);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 14px 30px -10px rgba(47,134,200,.7)}
+a:focus-visible{outline:3px solid var(--pale);outline-offset:3px}
+.grey{background:#f3f6fa}
+/* glass cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px;text-align:left}
+.card,.ev,.steps li,.news{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px var(--line),0 2px 4px rgba(15,23,32,.03),0 12px 32px -12px rgba(15,23,32,.12);border-radius:22px}
+.card{padding:28px}
+.card h3{margin:0 0 6px;font-size:1.15rem}
+.card p{margin:0;color:var(--muted)}
+.who{margin-top:28px}.who .card{padding:22px 24px}.wico{width:34px;height:34px;padding:7px;border-radius:10px;background:#eef6fc;color:var(--deep);margin-bottom:10px;display:block}
+
+/* price panel */
+#price{background:radial-gradient(ellipse 60% 70% at 50% 0%,rgba(68,166,227,.28),transparent 70%),linear-gradient(180deg,#141b26,#0b1018);color:#fff}
+#price h2{color:#fff}
+.price{font-size:clamp(5rem,14vw,8.5rem);font-weight:800;letter-spacing:-.05em;line-height:1;margin:14px 0 0;background:linear-gradient(180deg,#fff 30%,#9FD0F2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.per{font-size:1.3rem;color:#c9d6e3;margin:10px 0 0}
+.who .card a.more{display:inline-block;margin-top:10px;font-weight:600;text-decoration:none}.sample{max-width:620px;margin:40px auto 0;text-align:left}.slabel{margin:0 0 10px;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--deep);text-align:center}.mail{background:#fff;border-radius:16px;box-shadow:0 0 0 1px var(--line),0 12px 32px -12px rgba(15,23,32,.14);overflow:hidden}.mail .mh{padding:14px 20px;background:#f2f5f9;border-bottom:1px solid var(--line);font-size:.93rem;color:var(--muted);line-height:1.7}.mail .mh span{display:inline-block;min-width:56px;font-weight:600;color:#8a93a3}.mail .mh b{color:var(--ink)}.mail .mb{padding:18px 22px 6px;font-size:1rem;color:#2b3340}.mail .mb p{margin:0 0 12px}.mail .mb ol{margin:0 0 12px;padding-left:22px}.mail .mb li{padding:2px 0}.sfine{margin:10px 0 0;text-align:center;color:var(--muted);font-size:.9rem}.fstory{max-width:520px;margin:22px auto 0;color:var(--muted);font-size:1.04rem}
+#price .agentbox{max-width:600px;margin:34px auto 0;padding:24px 28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;text-align:left}#price .agentbox h3{margin:0 0 10px;color:#fff;font-size:1.15rem}#price .agentbox p{margin:0 0 10px;color:#c9d6e3;font-size:1.04rem}#price .agentbox p:last-child{margin-bottom:0}
+#price .note{color:#aebccb;font-size:1.08rem;max-width:560px;margin:26px auto 0}
+/* steps */
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:14px;counter-reset:s}
+.steps li{padding:22px 26px;text-align:left;display:flex;gap:20px;align-items:center;color:var(--muted)}
+.steps b{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:1.05rem;color:#fff;background:linear-gradient(180deg,#4fb0ea,#2f8fd3);box-shadow:0 6px 16px -6px rgba(47,134,200,.6)}
+/* newsletter */
+.news{list-style:none;padding:0;margin:40px 0 0;text-align:left;overflow:hidden}
+.news li+li{border-top:1px solid var(--line)}
+.news a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 26px;min-height:64px;color:var(--ink);text-decoration:none;transition:background .2s}
+.news a:hover{background:rgba(68,166,227,.06)}
+.news small{display:block;color:var(--muted);font-size:.95rem;margin-top:3px}
+.news strong{font-size:1.12rem;letter-spacing:-.01em}
+.news .go{color:var(--deep);font-size:1.5rem;flex:none}
+/* hmo */
+.hmo-box{max-width:620px;margin:28px auto 0;padding:22px 26px;background:#eef6fc;border-radius:16px;text-align:left}.hmo-box h3{margin:0 0 8px;font-size:1.1rem}.hmo-list{margin:0;padding-left:22px;color:var(--muted);font-size:1.06rem}.hmo-list li{padding:4px 0}
+/* faq */
+.faq{margin-top:36px;text-align:left}
+.faq div{padding:20px 4px;border-top:1px solid var(--line)}
+.faq div:last-child{border-bottom:1px solid var(--line)}
+.faq h3{margin:0 0 4px;font-size:1.1rem}
+.faq p{margin:0;color:var(--muted)}
+/* events */
+.events{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px;text-align:left}
+.ev{padding:26px;display:flex;flex-direction:column}
+.ev .date{align-self:flex-start;background:var(--ink);color:#fff;font-weight:600;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.ev h3{margin:14px 0 4px;font-size:1.22rem}
+.ev p{margin:0 0 6px;color:var(--muted)}
+.ev .org{font-size:.93rem}
+.ev a{margin-top:auto;padding-top:12px;font-weight:600;text-decoration:none;color:var(--deep);min-height:44px;display:inline-flex;align-items:center}
+.fine{color:var(--muted);font-size:.9rem;margin-top:24px}
+a{color:var(--deep)}
+.hello{background:radial-gradient(ellipse 60% 70% at 50% 100%,rgba(68,166,227,.16),transparent 70%),#fbfcfe}
+.sig{font-size:1.25rem;font-weight:600;margin-top:22px}
+footer{background:#0b1018;color:#aebccb;font-size:.88rem;padding:36px 0}
+footer p{max-width:620px;margin:0 auto 10px}
+footer a{color:var(--pale)}
+@media(max-width:640px){section{padding:64px 0}.hero{padding:48px 0 68px}h1{margin-top:32px}.cards,.events{grid-template-columns:1fr}.btn{width:100%;max-width:340px;font-size:1.12rem;min-height:56px}.bar img{height:26px}.steps li{padding:18px 20px}.news a{padding:20px}}
+
+.founder{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:36px;text-align:left}
+.founder img{width:96px;height:96px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 8px 24px rgba(30,41,59,.18);background:#cfd8e0}
+.founder .fname{margin:0;font-size:1.15rem;font-weight:700;letter-spacing:-.01em;color:#23272e}
+.founder .frole{margin:2px 0 0;font-size:.95rem;color:#5b6573}
+#cost{background:linear-gradient(180deg,#fafaf9 0%,#f5f5f4 100%);border-top:1px solid #e7e5e4;border-bottom:1px solid #e7e5e4}
+#cost h2{color:#1c1917}
+#cost .warn{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b45309;background:#fef3c7;border:1px solid #fcd34d;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.costs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px;text-align:left}
+.costs .card{background:#fff;border:1px solid #e7e5e4;border-top:4px solid #dc2626;box-shadow:0 10px 30px rgba(28,25,23,.06)}
+.costs .card:nth-child(even){border-top-color:#f59e0b}
+.costs .card .amt{display:block;font-size:1.6rem;font-weight:800;letter-spacing:-.02em;line-height:1.2;color:#b91c1c;margin:2px 0 8px}
+.costs .card a{font-weight:600;font-size:.93rem;text-decoration:none;color:#b91c1c}
+#cost .fine{margin-top:28px;padding:14px 18px;background:#fffbeb;border-left:4px solid #f59e0b;border-radius:10px;text-align:left;color:#57534e}
+#cost .fine a{color:#b45309}
+@media(max-width:640px){.costs{grid-template-columns:1fr}}
+
+.bar .r{display:flex;gap:18px;align-items:center}.bar a.nl{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center}.bar a.nl:hover{color:var(--deep)}
+.guide{text-align:left;padding:56px 0 72px}.guide h1{font-size:clamp(2rem,4.6vw,3rem);margin-top:0}.guide h2{font-size:1.3rem;margin:30px 0 8px;letter-spacing:-.01em}.guide p,.guide li{color:#2b3340;font-size:1.06rem}.checked{color:var(--muted);font-size:.92rem;margin-top:10px}.src{font-size:.93rem;color:var(--muted)}.src a{word-break:break-word}.crumb{font-size:.92rem}.cta{margin-top:28px;padding:18px 22px;background:#eef6fc;border-radius:16px}.card a.more{font-weight:600;text-decoration:none}
+</style>
+<style>
+.bar .in{gap:12px}.bar .home{display:flex;align-items:center;min-height:44px}.bar .r{display:flex;gap:6px;align-items:center}
+.bar a.nl{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;padding:0 10px;border-radius:10px}.bar a.nl:hover{color:var(--deep)}.bar a.nl.on{color:var(--deep)}
+.bar a.mini{margin-left:8px}.bar .home img{height:42px}.bar a.nl{white-space:nowrap}
+.flinks{line-height:2}
+@media(max-width:720px){.bar .in{flex-wrap:wrap;padding:6px 16px 2px;row-gap:0}.bar .r{display:contents}.bar .home{flex:1 1 55%}.bar a.mini{order:2;padding:8px 18px}.bar a.nl{order:3;flex:1 1 auto;justify-content:center;font-size:.9rem;padding:0 6px}.bar .home img{height:40px}}
+.tease{max-width:620px;margin:32px auto 0;text-align:left}.more2{display:inline-block;margin-top:22px;font-weight:600;text-decoration:none;font-size:1.06rem;min-height:44px;line-height:44px}
+.band{padding:56px 0}#price.band .price{font-size:clamp(3.6rem,10vw,5.5rem)}
+.about{text-align:left}.about h2{font-size:1.5rem;margin:36px 0 8px;letter-spacing:-.02em}.about p{color:#2b3340;font-size:1.08rem;margin:0 0 12px}.about ul{color:#2b3340;font-size:1.08rem;padding-left:22px}.about li{padding:3px 0}
+.ahero{display:flex;gap:22px;align-items:center;margin-top:8px}.ahero img{width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 8px 24px rgba(30,41,59,.18);flex:none}.ahero h1{margin:0;font-size:clamp(2.2rem,5vw,3.2rem)}
+@media(max-width:640px){.ahero{flex-direction:column;text-align:center}}
+</style>
+<style>/* centred menu */.bar .in{flex-direction:column;justify-content:center;align-items:center;gap:0;padding:8px 16px 6px}.bar .home{justify-content:center;min-height:0}.bar .home img{height:38px}.bar .r{display:flex!important;justify-content:center;align-items:center;gap:4px;flex-wrap:nowrap}.bar a.nl{order:0!important;flex:0 0 auto!important;min-height:40px;padding:0 12px!important}.bar a.mini{order:0!important;margin-left:10px;min-height:38px;padding:7px 18px}@media(max-width:720px){.bar .in{flex-wrap:nowrap;padding:6px 8px 6px}.bar .home img{height:32px}.bar .r{display:flex!important;gap:0}.bar a.nl{font-size:.86rem;padding:0 8px!important}.bar a.mini{margin-left:6px;padding:6px 14px;font-size:.88rem}}@media(max-width:380px){.bar a.nl{font-size:.8rem;padding:0 6px!important}.bar a.mini{padding:6px 12px}}</style>
+<style>/* left logo menu */.bar .in{flex-direction:row!important;justify-content:space-between!important;max-width:1080px;padding:6px 20px!important}.bar .home img{height:50px!important;width:50px!important;object-fit:contain}.bar a.mini{white-space:nowrap}.bar .r{justify-content:flex-end}@media(max-width:720px){.bar .in{padding:6px 10px!important;gap:4px}.bar .home img{height:40px!important;width:40px!important}.bar .r{gap:0}.bar a.nl{font-size:.82rem;padding:0 6px!important}.bar a.mini{margin-left:4px;padding:6px 12px;font-size:.84rem}}@media(max-width:380px){.bar .home img{height:34px!important;width:34px!important}.bar a.nl{font-size:.76rem;padding:0 4px!important}.bar a.mini{padding:6px 10px;font-size:.8rem}}</style>
+<style>/* phone dropdown menu */.bar .menubtn{display:none}@media(max-width:720px){.bar{position:sticky}.bar .in{flex-wrap:nowrap!important;flex-direction:row!important;justify-content:space-between!important;align-items:center;padding:6px 14px!important;position:relative}.bar .home{flex:0 0 auto!important;order:0!important;justify-content:flex-start!important}.bar .home img{height:42px!important;width:42px!important}.bar .menubtn{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border:0;background:transparent;cursor:pointer;border-radius:12px;padding:0}.bar .menubtn span,.bar .menubtn span::before,.bar .menubtn span::after{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;content:"";position:relative;transition:transform .2s,background .2s}.bar .menubtn span::before{position:absolute;top:-7px}.bar .menubtn span::after{position:absolute;top:7px}.bar.open .menubtn span{background:transparent}.bar.open .menubtn span::before{top:0;transform:rotate(45deg)}.bar.open .menubtn span::after{top:0;transform:rotate(-45deg)}.bar .r{display:none!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:rgba(251,252,254,.98);border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(15,23,32,.08);padding:6px 18px 18px}.bar.open{background:#fbfcfe}.bar.open .r{display:flex!important;background:#fbfcfe}.bar a.nl{order:0!important;flex:none!important;justify-content:flex-start;font-size:1.05rem!important;min-height:52px;padding:0 4px!important;border-bottom:1px solid var(--line);border-radius:0;white-space:normal}.bar a.mini{order:0!important;margin:16px 0 0!important;justify-content:center;min-height:50px;font-size:1.02rem!important;padding:10px 20px!important}}</style>
+
+<style>/* slogan and savings (draft 2026-11-18) */
+.slogan{margin:12px auto 0;font-size:clamp(1.05rem,2.2vw,1.28rem);font-weight:600;letter-spacing:.02em;color:var(--deep)}
+.hero .slogan{animation:rise .9s ease both;animation-delay:.04s}
+#savings{background:linear-gradient(180deg,#eef6fc 0%,#f5f9fc 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#savings h2{color:var(--ink)}
+.savings{margin:32px auto 0;padding:26px 32px 22px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 30px rgba(15,23,32,.06)}
+.savings ul{margin:0;padding:0;list-style:none}
+.savings li{position:relative;padding:10px 0 10px 26px;color:var(--ink);font-size:1.06rem;line-height:1.5}
+.savings li:first-child{padding-top:0}
+.savings li:last-child{padding-bottom:0}
+.savings li::before{content:"";position:absolute;left:0;top:.75em;width:9px;height:9px;border-radius:50%;background:var(--sky)}
+#savings .fine{margin:16px 0 0;padding:14px 0 0;background:none;border:0;border-top:1px solid var(--line);font-size:.8rem;line-height:1.45;text-align:left;color:var(--muted)}
+@media(max-width:640px){.savings{margin-top:28px;padding:22px 20px 18px}}
+
+.visintro{padding:24px 0 0;background:#fbfcfe}
+.visintro .illu{max-width:520px;margin:0 auto}
+.illu img{width:100%;height:auto;display:block}
+
+/* tiered pricing preview */
+#price{background:#f3f6fa;color:var(--ink);padding:56px 0 72px}
+#price h2{color:var(--ink)}
+#price .slogan{color:var(--deep)}
+#price .wrap.wide{max-width:1080px}
+#price .lead{max-width:640px;color:var(--muted)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px 0 0;align-items:stretch}
+.tier{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 0 0 1px var(--line),0 2px 4px rgba(15,23,32,.03),0 12px 32px -12px rgba(15,23,32,.12);padding:28px 24px 26px;text-align:center}
+.tier-popular{border:2px solid var(--sky);box-shadow:0 0 0 1px rgba(68,166,227,.25),0 12px 32px -10px rgba(47,134,200,.28);padding-top:36px}
+.tier-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#4fb0ea,#2f8fd3);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.tier h3{margin:0;font-size:1.05rem;color:var(--ink);font-weight:700}
+.tier .tier-price{font-size:clamp(2.2rem,4vw,3.1rem);font-weight:800;letter-spacing:-.04em;line-height:1.05;margin:14px 0 0;color:var(--ink)}
+.tier .tier-per{margin:6px 0 0;color:var(--muted);font-size:.98rem}
+.tier .tier-example{margin:14px 0 0;color:var(--ch);font-size:.98rem}
+.tier-terms{max-width:560px;margin:22px auto 0;color:var(--muted);font-size:.98rem;line-height:1.45;text-align:center}
+.calc{max-width:520px;margin:36px auto 0;padding:22px 24px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 0 0 1px var(--line),0 8px 24px -12px rgba(15,23,32,.1);text-align:center}
+.calc label{display:block;font-weight:600;font-size:1.02rem}
+.calc input{width:120px;margin:12px auto 0;display:block;font-size:1.2rem;font-weight:700;text-align:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:#fbfcfe}
+.calc input:focus{outline:3px solid var(--pale);outline-offset:2px;border-color:var(--sky)}
+.calc-out{margin:12px 0 0;color:var(--ink);font-size:1.08rem;font-weight:600}
+#price .agentbox{max-width:640px;margin:36px auto 0;padding:24px 28px;background:#fff;border:1px solid var(--line);border-radius:18px;text-align:left;box-shadow:0 0 0 1px var(--line),0 8px 24px -12px rgba(15,23,32,.08)}
+#price .agentbox h3{margin:0 0 10px;color:var(--ink);font-size:1.15rem}
+#price .agentbox p{margin:0 0 10px;color:#2b3340;font-size:1.04rem}
+#price .agentbox p:last-child{margin-bottom:0}
+#price .note{color:var(--muted);font-size:1.02rem;max-width:640px;margin:18px auto 0}
+@media(max-width:800px){.tiers{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}.tier-popular{padding-top:36px}}
+@media(max-width:640px){#price{padding:40px 0 56px}.calc{padding:18px 16px}.calc input{min-height:48px}}
+</style>
+<style>/* savings calculator page (preview 2026-11-29) */
+.shero{padding:64px 0 40px;background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(68,166,227,.22),transparent 70%),linear-gradient(180deg,#eef6fc,#fbfcfe)}
+.shero h1{margin-top:8px;font-size:clamp(2.3rem,5.6vw,3.9rem)}
+.scalc{padding:24px 0 72px}
+.sc-box{max-width:640px;margin:0 auto;padding:28px 28px 24px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 0 0 1px var(--line),0 2px 4px rgba(15,23,32,.03),0 12px 32px -12px rgba(15,23,32,.12);text-align:left}
+.sc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sc-field label{display:block;font-weight:600;font-size:.98rem;line-height:1.3;min-height:2.6em}
+.sc-in{display:flex;align-items:center;margin-top:8px;border:1px solid rgba(15,23,32,.16);border-radius:12px;background:#fbfcfe;padding:0 12px}
+.sc-in:focus-within{outline:3px solid var(--pale);outline-offset:2px;border-color:var(--sky)}
+.sc-in span{color:var(--muted);font-weight:600;font-size:1.1rem}
+.sc-in input{width:100%;min-width:0;border:0;background:transparent;font-size:1.2rem;font-weight:700;color:var(--ink);padding:11px 6px;min-height:48px}
+.sc-in input:focus{outline:none}
+.sc-hint{margin:10px 0 0;font-size:.88rem;color:var(--muted)}
+.sc-res{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.sc-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:1.04rem;color:#2b3340}
+.sc-row b{white-space:nowrap;color:var(--ink)}
+.sc-row small{display:block;color:var(--muted);font-size:.88rem}
+.sc-save{margin-top:12px;padding:18px 20px;border-radius:16px;background:#eef6fc;text-align:center}
+.sc-save .big{display:block;font-size:clamp(2.2rem,6vw,3rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;color:var(--deep)}
+.sc-save p{margin:6px 0 0;color:#2b3340}
+.sc-sum{margin:14px 0 0;color:#2b3340;font-size:1rem}
+.plain{text-align:left}
+.plain p,.plain li{color:#2b3340;font-size:1.06rem}
+.plain ul{padding-left:22px}.plain li{padding:3px 0}
+.hsteps{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px;counter-reset:h}
+.hsteps li{background:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px var(--line),0 12px 32px -12px rgba(15,23,32,.12);border-radius:20px;padding:20px 24px 20px 72px;position:relative;text-align:left;color:#2b3340;counter-increment:h}
+.hsteps li::before{content:counter(h);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;background:linear-gradient(180deg,#4fb0ea,#2f8fd3)}
+.hsteps h3{margin:0 0 4px;font-size:1.1rem;color:var(--ink)}
+.hsteps p{margin:0;font-size:1.02rem}
+.official{max-width:640px;margin:22px auto 0;font-size:1.12rem;color:#2b3340}
+.srcs{text-align:left;font-size:.88rem;color:var(--muted);margin-top:28px}.srcs a{word-break:break-word}
+@media(max-width:640px){.shero{padding:40px 0 28px}.sc-grid{grid-template-columns:1fr}.sc-field label{min-height:0}.sc-box{padding:22px 18px 20px}.hsteps li{padding:18px 18px 18px 64px}.hsteps li::before{left:16px;top:18px}}
+</style>
+</head>
+<body>
+<div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
+<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
+
+<section class="shero"><div class="wrap">
+<p class="slogan">Self manage with confidence</p>
+<h1>Self manage and <span class="grad">keep the agent fee.</span></h1>
+<p class="lead">Put in your rent and your agent's management fee to see what you could keep each year by self managing with Property Nudge.</p>
+</div></section>
+
+<section class="scalc"><div class="wrap">
+<div class="sc-box" id="calculator">
+<div class="sc-grid">
+<div class="sc-field"><label for="rent">Monthly rent per property</label><div class="sc-in"><span>£</span><input id="rent" type="number" min="0" max="50000" step="25" inputmode="decimal" value="1100"></div></div>
+<div class="sc-field"><label for="count">Number of properties</label><div class="sc-in"><input id="count" type="number" min="1" max="99" step="1" inputmode="numeric" value="1"></div></div>
+<div class="sc-field"><label for="fee">Agent's management fee</label><div class="sc-in"><input id="fee" type="number" min="0" max="40" step="0.1" inputmode="decimal" value="15"><span>%</span></div></div>
+</div>
+<p class="sc-hint">Use the fee including VAT. Full management in England averages about 15.6% of the rent including VAT (<a href="https://getbudgy.co.uk/guide/letting-agent-fees">Budgy, November 2026</a>). If your agent quotes "12% plus VAT", that's 14.4%.</p>
+<div class="sc-res" aria-live="polite">
+<div class="sc-row"><span>Your agent costs<small id="agent-sub">15% of £1,100 a month</small></span><b id="agent-out">£165.00 a month<br>£1,980 a year</b></div>
+<div class="sc-row"><span>Property Nudge costs<small id="pn-sub">1 property at £14.99 each</small></span><b id="pn-out">£14.99 a month<br>£179.88 a year</b></div>
+<div class="sc-save"><span class="big" id="save-out">£1,800 a year</span><p id="save-sub">is what you could keep by self managing with Property Nudge.</p></div>
+<p class="sc-sum" id="sum-out"></p>
+</div>
+</div>
+<p class="fine">Figures are illustrative and leave out agent extras such as set-up, inspection or renewal fees. Agent fees are an allowable expense for tax, so your saving after tax may be lower. Property Nudge is £14.99 per property, per month for 1 to 2 properties, £10.99 for 3 to 5 and £9.99 for 6 or more, with the lower rate on every property once you reach that band. Monthly, with 30 days' notice to stop.</p>
+</div></section>
+
+<section class="grey"><div class="wrap">
+<h2>What you keep, and what you take on.</h2>
+<p class="official">Property Nudge is an admin service that tracks your compliance dates, contacts you before they're due and gives you the names of registered contractors to get the work done, so you can self manage with confidence.</p>
+<div class="cards">
+<div class="card"><h3>Keep your agent for a tenant find</h3><p>You don't have to find tenants yourself. Many agents offer a one-off tenant find, typically around 9.6% of the first year's rent. Use that, then self manage with Property Nudge looking after the compliance dates.</p></div>
+<div class="card"><h3>Registered contractors when work is due</h3><p>When a certificate or check is coming up, we give you the names of registered local trades, like Gas Safe engineers, qualified electricians and EPC assessors. You book the one you want.</p></div>
+<div class="card"><h3>You handle the day to day</h3><p>Self managing means answering tenant queries, arranging repairs and collecting the rent yourself. Property Nudge doesn't do those things, so it suits landlords who are happy to be the tenant's contact.</p></div>
+<div class="card"><h3>Nothing to install</h3><p>It's all by email. You send us your dates, we check them back with you and contact you in good time before each one is due.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Moving from full management to self managing.</h2>
+<p class="lead">Before starting Property Nudge, Jack worked in lettings, managing a team that looked after more than 300 properties. These are the things a smooth handover covers.</p>
+<ol class="hsteps">
+<li><h3>Check your agent's terms</h3><p>Look for the notice period and any withdrawal or termination fee, then give notice in writing. Some agents charge a fee if they found the current tenant, so it's worth knowing before you decide when to move.</p></li>
+<li><h3>Ask for the paperwork</h3><p>Request copies of the tenancy agreement, gas safety record, electrical report (EICR), EPC, deposit protection details, inventory and any licence. These give you every date you need.</p></li>
+<li><h3>Sort out the deposit</h3><p>Agree with the agent how the deposit moves into a scheme in your name, and make sure your tenant gets the updated deposit details. Our <a href="/guides/deposit-protection-deadlines/">deposit protection guide</a> covers the timings.</p></li>
+<li><h3>Collect keys and contacts</h3><p>Get every set of keys, the latest meter readings, and the contacts the agent used for repairs, so nothing is lost in the move.</p></li>
+<li><h3>Introduce yourself to your tenant</h3><p>Write to your tenant with your contact details for repairs, your bank details for the rent, and an address in England or Wales where they can send notices.</p></li>
+<li><h3>Send us your dates</h3><p>Sign up and send us your certificate dates. We log them, check them back with you and contact you before each one is due.</p></li>
+</ol>
+</div></section>
+
+<section class="hello"><div class="wrap">
+<h2>Ready to keep more of your rent?</h2>
+<p class="lead">From £9.99 to £14.99 per property, per month. Monthly, with 30 days' notice to stop.</p>
+<a class="btn" href="/sign-up/">Sign up</a>
+<p class="srcs">Sources: full management, rent collection and tenant find figures are medians including VAT from <a href="https://getbudgy.co.uk/guide/letting-agent-fees">Budgy's letting agent fees guide</a>, based on 6,483 branches across England checked in November 2026. This page is general information for landlords in England, not legal or tax advice.</p>
+</div></section>
+
+<footer><div class="wrap">
+<p class="flinks"><a href="/how-it-works/">How it works</a> &middot; <a href="/pricing/">Pricing</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/free-check/">Free compliance check</a> &middot; <a href="/events/">Local landlord events</a> &middot; <a href="/savings/">Savings calculator</a> &middot; <a href="/pricing/#cost">Risks</a> &middot; <a href="/newsletter/">Newsletter</a> &middot; <a href="/about/">About</a></p>
+<p><a href="/privacy/">Privacy</a></p>
+<p>Property Nudge. Self manage with confidence.</p>
+<p>Property Nudge Ltd, registered in England and Wales, company number 17565393.</p>
+</div></footer>
+
+<script>
+(function(){
+  var rentEl=document.getElementById('rent'),countEl=document.getElementById('count'),feeEl=document.getElementById('fee');
+  function rate(n){return n<=2?14.99:n<=5?10.99:9.99;}
+  function gbp(x,dp){return '£'+x.toLocaleString('en-GB',{minimumFractionDigits:dp,maximumFractionDigits:dp});}
+  function num(el,d){var v=parseFloat(el.value);return isFinite(v)&&v>=0?v:d;}
+  function set(id,html){document.getElementById(id).innerHTML=html;}
+  function update(){
+    var rent=num(rentEl,0),n=Math.max(1,Math.min(99,Math.round(num(countEl,1)))),fee=Math.min(40,num(feeEl,0));
+    var agentM=rent*n*fee/100,agentY=agentM*12;
+    var r=rate(n),pnM=Math.round(n*r*100)/100,pnY=Math.round(pnM*1200)/100;
+    var saveY=agentY-pnY;
+    var noun=n===1?'property':'properties';
+    set('agent-sub',fee.toLocaleString('en-GB')+'% of '+gbp(rent,0)+' a month'+(n>1?' on each of '+n+' properties':''));
+    set('agent-out',gbp(agentM,2)+' a month<br>'+gbp(Math.round(agentY),0)+' a year');
+    set('pn-sub',n+' '+noun+' at '+gbp(r,2)+' each');
+    set('pn-out',gbp(pnM,2)+' a month<br>'+gbp(pnY,2)+' a year');
+    if(saveY>0){
+      set('save-out',gbp(Math.round(saveY),0)+' a year');
+      set('save-sub','is what you could keep by self managing with Property Nudge.');
+      set('sum-out','That works out at about '+gbp(saveY/12,2)+' a month back in your pocket, while we keep track of your compliance dates.');
+    }else{
+      set('save-out','Enter your figures');
+      set('save-sub','Put in your monthly rent and your agent\'s fee to see the difference.');
+      set('sum-out','');
+    }
+  }
+  [rentEl,countEl,feeEl].forEach(function(el){el.addEventListener('input',update);el.addEventListener('change',update);});
+  update();
+})();
+</script>
+</body>
+</html>
