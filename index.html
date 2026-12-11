@@ -206,6 +206,50 @@ footer a{color:var(--pale)}
 @media(max-width:640px){#price{padding:16px 0 48px}}
 .support{margin-top:28px;grid-template-columns:1fr}.support .card{padding:26px 28px}.support .card h3{font-size:1.25rem}.support .card a{font-weight:600;text-decoration:none}
 </style>
+<style>
+/* fines section (preview 2026-12-11) */
+#stakes{background:#fbfcfe}
+#stakes .wrap{max-width:960px}
+#stakes .lead{max-width:640px}
+.stakes{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:40px 0 0;text-align:left}
+.stake{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 0 0 1px var(--line),0 12px 32px -14px rgba(15,23,32,.12);padding:22px 24px 20px;display:flex;flex-direction:column}
+.stake h3{margin:0;font-size:1.1rem;color:var(--ink)}
+.stake .amt{margin:6px 0 0;font-size:1.32rem;font-weight:800;letter-spacing:-.02em;line-height:1.2;color:var(--deep)}
+.stake p{margin:0}
+.stake .what{margin-top:8px;color:#2b3340;font-size:1rem;line-height:1.5}
+.stake .src{margin-top:auto;padding-top:12px;font-size:.86rem;color:var(--muted);line-height:1.5}
+.stake .src a{color:var(--deep);font-weight:600;text-decoration:none}
+.stake .src a:hover{text-decoration:underline}
+.stakes-note{max-width:720px;margin:26px auto 0;text-align:left;color:var(--muted);font-size:.92rem;line-height:1.55}
+.stakes-note p{margin:0 0 10px}
+.stakes-note a{color:var(--deep);font-weight:600}
+@media(max-width:720px){.stakes{grid-template-columns:1fr}.stake{padding:20px 20px 18px}}
+/* savings calculator on Home (same markup, styles and script as /savings/) */
+#calc{background:linear-gradient(180deg,#eef6fc 0%,#f5f9fc 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:72px 0 64px}
+#calc .lead{max-width:600px;margin-bottom:30px}
+#calc .fine{max-width:640px;margin:20px auto 0;text-align:left}
+#calc .calc-more{margin:18px auto 0;font-size:1.02rem}
+#calc .calc-more a{font-weight:600;text-decoration:none;color:var(--deep)}
+#calc .calc-more a:hover{text-decoration:underline}
+.sc-box{max-width:640px;margin:0 auto;padding:28px 28px 24px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 0 0 1px var(--line),0 2px 4px rgba(15,23,32,.03),0 12px 32px -12px rgba(15,23,32,.12);text-align:left}
+.sc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sc-field label{display:block;font-weight:600;font-size:.98rem;line-height:1.3;min-height:2.6em}
+.sc-in{display:flex;align-items:center;margin-top:8px;border:1px solid rgba(15,23,32,.16);border-radius:12px;background:#fbfcfe;padding:0 12px}
+.sc-in:focus-within{outline:3px solid var(--pale);outline-offset:2px;border-color:var(--sky)}
+.sc-in span{color:var(--muted);font-weight:600;font-size:1.1rem}
+.sc-in input{width:100%;min-width:0;border:0;background:transparent;font-size:1.2rem;font-weight:700;color:var(--ink);padding:11px 6px;min-height:48px}
+.sc-in input:focus{outline:none}
+.sc-hint{margin:10px 0 0;font-size:.88rem;color:var(--muted)}
+.sc-res{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.sc-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:1.04rem;color:#2b3340}
+.sc-row b{white-space:nowrap;color:var(--ink)}
+.sc-row small{display:block;color:var(--muted);font-size:.88rem}
+.sc-save{margin-top:12px;padding:18px 20px;border-radius:16px;background:#eef6fc;text-align:center}
+.sc-save .big{display:block;font-size:clamp(2.2rem,6vw,3rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;color:var(--deep)}
+.sc-save p{margin:6px 0 0;color:#2b3340}
+.sc-sum{margin:14px 0 0;color:#2b3340;font-size:1rem}
+@media(max-width:640px){#calc{padding:52px 0 48px}.sc-grid{grid-template-columns:1fr}.sc-field label{min-height:0}.sc-box{padding:22px 18px 20px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
@@ -239,6 +283,45 @@ footer a{color:var(--pale)}
 <div class="card"><h3>Questions between reminders? Just ask.</h3><p>Is that EPC still valid? What does a Renters' Rights update mean for you? Which paperwork applies before a new tenancy starts? Email us anytime at <a href="mailto:propertynudge@gmail.com">propertynudge@gmail.com</a> with any compliance question, and we'll reply in plain English, or have a quick phone or video call if that's easier to talk through. We help you understand your next steps and point you in the right direction. If something needs a specialist solicitor, surveyor or letting agent, we'll tell you straight.</p></div>
 </div>
 <a class="more2" href="/how-it-works/">See a sample reminder and what you get &rsaquo;</a>
+</div></section>
+<section id="stakes"><div class="wrap">
+<h2>What&#x27;s at stake, and how we help you stay clear of it.</h2>
+<p class="lead">Most fines come from a missed date, not a bad landlord. Keeping track is exactly what we do. Here is what the main rules can cost if they&#x27;re missed, so you can see why a steady reminder is worth having.</p>
+<div class="stakes">
+<article class="stake"><h3>Gas safety</h3><p class="amt">A substantial fine and/or prison on prosecution</p><p class="what">A check by a Gas Safe registered engineer is due every 12 months, and tenants need a copy of the record.</p><p class="src"><a href="/guides/gas-safety-certificate-expiry/">Read our guide</a> &middot; Source: <a href="https://www.hse.gov.uk/gas/domestic/faqlandlord.htm">HSE</a></p></article>
+<article class="stake"><h3>Electrical safety</h3><p class="amt">Up to £40,000</p><p class="what">An electrical installation check is due at least every 5 years, with the report given to your tenants.</p><p class="src"><a href="/guides/eicr-how-often-fail/">Read our guide</a> &middot; Sources: <a href="https://www.legislation.gov.uk/uksi/2020/312/part/5">legislation.gov.uk</a>, <a href="https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance">GOV.UK</a></p></article>
+<article class="stake"><h3>Smoke and carbon monoxide alarms</h3><p class="amt">Up to £5,000</p><p class="what">Working alarms, tested on the first day of each tenancy. The penalty applies if a council notice to put things right isn&#x27;t followed.</p><p class="src"><a href="/guides/smoke-co-alarm-rules-landlords/">Read our guide</a> &middot; Source: <a href="https://www.gov.uk/government/publications/smoke-and-carbon-monoxide-alarms-explanatory-booklet-for-landlords/the-smoke-and-carbon-monoxide-alarm-england-regulations-2015-qa-booklet-for-the-private-rented-sector-landlords-and-tenants">GOV.UK</a></p></article>
+<article class="stake"><h3>Energy performance certificate (EPC)</h3><p class="amt">Up to £5,000 per property</p><p class="what">A valid EPC rated E or above, unless a registered exemption applies.</p><p class="src">Sources: <a href="https://www.legislation.gov.uk/uksi/2015/962/regulation/40">legislation.gov.uk</a>, <a href="https://www.gov.uk/guidance/domestic-private-rented-property-minimum-energy-efficiency-standard-landlord-guidance">GOV.UK</a></p></article>
+<article class="stake"><h3>Deposit protection</h3><p class="amt">1 to 3 times the deposit</p><p class="what">Protect the deposit in a government approved scheme within 30 days and give your tenant the details. A court can order the payment if a tenant claims.</p><p class="src"><a href="/guides/deposit-protection-deadlines/">Read our guide</a> &middot; Sources: <a href="https://www.legislation.gov.uk/ukpga/2004/34/section/214">legislation.gov.uk</a>, <a href="https://www.gov.uk/deposit-protection-schemes-and-landlords/if-you-dont-protect-your-tenants-deposit">GOV.UK</a></p></article>
+<article class="stake"><h3>Right to Rent</h3><p class="amt">Up to £10,000 per tenant</p><p class="what">Check that adult tenants have the right to rent before the tenancy starts. The figure is for a first breach, and a repeat breach can be up to £20,000.</p><p class="src">Source: <a href="https://www.gov.uk/penalties-illegal-renting">GOV.UK</a></p></article>
+<article class="stake"><h3>HMO licensing</h3><p class="amt">An unlimited fine, or a council penalty of up to £40,000</p><p class="what">Many shared houses need a licence from the council, and some councils add their own schemes.</p><p class="src"><a href="/guides/hmo-compliance-dates/">Read our guide</a> &middot; Sources: <a href="https://www.legislation.gov.uk/ukpga/2004/34/section/72">legislation.gov.uk</a>, <a href="https://www.gov.uk/government/publications/civil-penalties-under-the-renters-rights-act-2025-and-other-housing-legislation/civil-penalties-under-the-renters-rights-act-2025-and-other-housing-legislation">GOV.UK</a></p></article>
+<article class="stake"><h3>Landlord register</h3><p class="amt">Up to £7,000</p><p class="what">From 15 December 2026, landlords register each rented property on the new national database, region by region. Giving false information knowingly or recklessly can bring up to £40,000.</p><p class="src">Source: <a href="https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords">GOV.UK</a></p></article>
+</div>
+<div class="stakes-note">
+<p>The Renters&#x27; Rights Act 2025 also lets councils issue civil penalties of up to £7,000 for breaches and up to £40,000 for offences or repeat breaches, for example unlawful eviction. <a href="https://www.gov.uk/government/publications/civil-penalties-under-the-renters-rights-act-2025-and-other-housing-legislation/civil-penalties-under-the-renters-rights-act-2025-and-other-housing-legislation">Source: GOV.UK</a></p>
+<p>These are the most a penalty can be in England, as checked in December 2026. Councils and courts decide each case on its facts. This is general information, not legal advice.</p>
+</div>
+<a class="more2" href="/guides/">Read our free guides &rsaquo;</a>
+</div></section>
+<section id="calc"><div class="wrap">
+<h2>See what you could save.</h2>
+<p class="lead">Put in your rent and your agent&#x27;s management fee to see what you could keep each year by self managing with us.</p>
+<div class="sc-box" id="calculator">
+<div class="sc-grid">
+<div class="sc-field"><label for="rent">Monthly rent per property</label><div class="sc-in"><span>£</span><input id="rent" type="number" min="0" max="50000" step="25" inputmode="decimal" value="1100"></div></div>
+<div class="sc-field"><label for="count">Number of properties</label><div class="sc-in"><input id="count" type="number" min="1" max="99" step="1" inputmode="numeric" value="1"></div></div>
+<div class="sc-field"><label for="fee">Agent's management fee</label><div class="sc-in"><input id="fee" type="number" min="0" max="40" step="0.1" inputmode="decimal" value="15"><span>%</span></div></div>
+</div>
+<p class="sc-hint">Use the fee including VAT. Most full management fees are up to 15% of the rent. If your agent quotes "12% plus VAT", that's 14.4%.</p>
+<div class="sc-res" aria-live="polite">
+<div class="sc-row"><span>Your agent costs<small id="agent-sub">15% of £1,100 a month</small></span><b id="agent-out">£165.00 a month<br>£1,980 a year</b></div>
+<div class="sc-row"><span>Property Nudge costs<small id="pn-sub">1 property at £14.99 each</small></span><b id="pn-out">£14.99 a month<br>£179.88 a year</b></div>
+<div class="sc-save"><span class="big" id="save-out">£1,800 a year</span><p id="save-sub">is what you could keep by self managing with Property Nudge.</p></div>
+<p class="sc-sum" id="sum-out"></p>
+</div>
+</div>
+<p class="fine">Figures are illustrative and leave out agent extras such as set-up, inspection or renewal fees. Agent fees are an allowable expense for tax, so your saving after tax may be lower. Property Nudge is £14.99 per property, per month for 1 to 2 properties, £10.99 for 3 to 5 and £9.99 for 6 or more, with the lower rate on every property once you reach that band. Monthly, with 30 days' notice to stop.</p>
+<p class="calc-more"><a href="/savings/">See the full savings page &rsaquo;</a></p>
 </div></section>
 <section id="price"><div class="wrap wide">
 <h2>Simple monthly prices.</h2>
@@ -326,5 +409,36 @@ footer a{color:var(--pale)}
 <p>Property Nudge. Self manage with confidence.</p>
 <p>Property Nudge Ltd, registered in England and Wales, company number 17565393.</p>
 </div></footer>
+<script>
+(function(){
+  var rentEl=document.getElementById('rent'),countEl=document.getElementById('count'),feeEl=document.getElementById('fee');
+  function rate(n){return n<=2?14.99:n<=5?10.99:9.99;}
+  function gbp(x,dp){return '£'+x.toLocaleString('en-GB',{minimumFractionDigits:dp,maximumFractionDigits:dp});}
+  function num(el,d){var v=parseFloat(el.value);return isFinite(v)&&v>=0?v:d;}
+  function set(id,html){document.getElementById(id).innerHTML=html;}
+  function update(){
+    var rent=num(rentEl,0),n=Math.max(1,Math.min(99,Math.round(num(countEl,1)))),fee=Math.min(40,num(feeEl,0));
+    var agentM=rent*n*fee/100,agentY=agentM*12;
+    var r=rate(n),pnM=Math.round(n*r*100)/100,pnY=Math.round(pnM*1200)/100;
+    var saveY=agentY-pnY;
+    var noun=n===1?'property':'properties';
+    set('agent-sub',fee.toLocaleString('en-GB')+'% of '+gbp(rent,0)+' a month'+(n>1?' on each of '+n+' properties':''));
+    set('agent-out',gbp(agentM,2)+' a month<br>'+gbp(Math.round(agentY),0)+' a year');
+    set('pn-sub',n+' '+noun+' at '+gbp(r,2)+' each');
+    set('pn-out',gbp(pnM,2)+' a month<br>'+gbp(pnY,2)+' a year');
+    if(saveY>0){
+      set('save-out',gbp(Math.round(saveY),0)+' a year');
+      set('save-sub','is what you could keep by self managing with Property Nudge.');
+      set('sum-out','That works out at about '+gbp(Math.round(saveY/12),0)+' a month back in your pocket, while we keep track of your compliance dates.');
+    }else{
+      set('save-out','Enter your figures');
+      set('save-sub','Put in your monthly rent and your agent\'s fee to see the difference.');
+      set('sum-out','');
+    }
+  }
+  [rentEl,countEl,feeEl].forEach(function(el){el.addEventListener('input',update);el.addEventListener('change',update);});
+  update();
+})();
+</script>
 </body>
 </html>
