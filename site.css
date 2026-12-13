@@ -463,3 +463,39 @@ b,strong{font-weight:600}
  .site-head.open .site-nav a[aria-current=page]{border-bottom-color:rgba(247,245,240,.22);color:#fff}
  .site-head.open .site-nav .btn{border-bottom:1px solid var(--paper);color:var(--green)}
 }
+
+/* ---- review fixes 2026-12-13 ---- */
+/* heading order: visually unchanged h3 look on h2 elements */
+h2.h3{font-size:1.3rem;line-height:1.28}
+.pillars h2.h3{font-size:1.35rem;margin:10px 0 8px;font-weight:600}
+.tier h2.h3{font-size:1.2rem;margin:0 0 12px}
+.card h2.h3{margin:0 0 8px;font-weight:600}
+.annual>h2.h3{font-size:clamp(1.5rem,2.6vw,2rem)}
+h1.h2{font-size:clamp(1.75rem,3.2vw,2.45rem);line-height:1.15}
+/* mobile header Sign up */
+.head-signup{display:none}
+@media(max-width:880px){
+ .head-signup{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:44px;padding:0 15px;border-radius:6px;background:var(--paper);color:var(--green);font:600 .85rem var(--sans);text-decoration:none;white-space:nowrap;border:1px solid var(--paper)}
+ .head-signup:hover{background:var(--linen)}
+ .site-head .hb{gap:10px}
+}
+@media(max-width:420px){
+ .logo-svg{height:30px}
+ .head-signup{padding:0 12px;font-size:.8rem}
+ .menu-btn{padding:9px 12px;gap:7px}
+}
+@media(max-width:379px){
+ .menu-btn{font-size:0;gap:0;min-width:44px;justify-content:center;padding:9px 13px}
+}
+/* founder strip */
+.founder-sec{padding:0 0 48px;border-top:0}
+.founder{display:flex;gap:28px;align-items:center;padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.founder img{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--line)}
+.founder .fname{font-family:var(--serif);font-size:1.3rem;font-weight:500;color:var(--ink);margin:0 0 6px}
+.founder .fcopy{margin:0;color:var(--stone);max-width:680px}
+.founder .fmore{margin:10px 0 0}
+@media(max-width:640px){.founder{flex-direction:column;align-items:flex-start;gap:18px}}
+/* sign-up: button right under consent, details below */
+.formcard form>.btn{margin-top:22px}
+.formcard form>.next{margin:30px 0 0}
+@media(max-width:339px){.logo-svg{height:24px}}
