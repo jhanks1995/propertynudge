@@ -359,3 +359,65 @@ p,li,dd{overflow-wrap:break-word}
  blockquote{padding-left:20px}
  .site-foot .f1{flex-direction:column}
 }
+
+/* Property Health Check flagship (13 Dec 2026) */
+section.phc{background:var(--linen2)}
+.phc .phc-head{max-width:760px;margin-bottom:44px}
+.phc .phc-head .lead{margin:0}
+.phc-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:68px;align-items:start}
+.phc-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line);counter-reset:p}
+.phc-list li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:24px 0;border-top:1px solid var(--line)}
+.phc-list li::before{content:counter(p,decimal-leading-zero);font-size:.75rem;letter-spacing:.14em;color:var(--green);font-weight:600;padding-top:6px}
+.phc-list h3{font-size:1.38rem;margin:0 0 6px;line-height:1.25}
+.phc-list p{margin:0;color:var(--stone);font-size:.93rem;line-height:1.62}
+.phc-list p b{color:var(--ink);font-weight:500}
+.specimen{background:#FAF9F5;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.sp-head{padding:22px 28px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.sp-head .k{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:600;margin:0 0 6px}
+.sp-head .to{text-wrap:balance;font-family:var(--serif);font-size:1.12rem;color:var(--ink);margin:0;line-height:1.35}
+.sp-body{padding:6px 28px 8px}
+.sp-prop{padding:20px 0 6px}
+.sp-prop+.sp-prop{border-top:1px solid var(--line)}
+.sp-prop h4{font-family:var(--serif);font-weight:500;font-size:1.22rem;margin:0 0 8px;color:var(--ink)}
+.sp-prop h4 span{font-family:var(--sans);font-weight:400;font-size:.8rem;color:var(--stone);margin-left:6px}
+.sp-row{display:grid;grid-template-columns:1fr 1.3fr auto;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line);font-size:.88rem}
+.sp-row:first-of-type{border-top:0}
+.sp-row .a{color:var(--ink)}
+.sp-row .b{color:var(--stone)}
+.st{display:inline-block;font-size:.72rem;font-weight:500;border-radius:99px;padding:3px 11px;white-space:nowrap;text-align:center;min-width:92px}
+.st-ok{background:var(--sage);color:var(--green)}
+.st-soon{background:#F1E6CC;color:#6B5420}
+.sp-head .st{min-width:0;flex:none;margin-top:2px}
+.sp-note{margin:0;padding:18px 28px;border-top:1px solid var(--line);font-size:.9rem;color:#3b3935}
+.sp-note .k{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);font-weight:500;margin-bottom:5px}
+.sp-note+.sp-note{background:var(--linen2)}
+.sp-sign{padding:14px 28px 18px;border-top:1px solid var(--line);font-family:var(--serif);font-style:italic;color:var(--stone);font-size:1rem;margin:0}
+.phc-cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.phc-cta .more{margin:0}
+.phc-cta .btn{margin:0}
+.spec-fine{font-size:.8rem;color:var(--stone);margin:10px 2px 0}
+.covers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}
+.covers>div{padding:26px 26px 28px;border-left:1px solid var(--line)}
+.covers>div:nth-child(3n+1){border-left:0;padding-left:0}
+.covers>div:nth-child(n+4){border-top:1px solid var(--line)}
+.covers h3{font-size:1.2rem;margin:0 0 6px}
+.covers p{margin:0;color:var(--stone);font-size:.9rem}
+@media(max-width:980px){
+ .phc-grid{grid-template-columns:1fr;gap:40px}
+ .covers{grid-template-columns:1fr 1fr}
+ .covers>div,.covers>div:nth-child(3n+1){border-left:0;padding-left:0;border-top:1px solid var(--line)}
+ .covers>div:nth-child(even){border-left:1px solid var(--line);padding-left:24px}
+ .covers>div:nth-child(-n+2){border-top:0}
+}
+@media(max-width:640px){
+ .phc-list li{grid-template-columns:34px 1fr}
+ .sp-head{flex-direction:column;gap:12px;padding:20px 20px 16px}
+ .sp-body{padding:4px 20px 6px}
+ .sp-note,.sp-sign{padding-left:20px;padding-right:20px}
+ .sp-row{grid-template-columns:1fr auto;gap:2px 12px}
+ .sp-row .b{grid-column:1;grid-row:2}
+ .sp-row .st{grid-column:2;grid-row:1 / span 2;align-self:center}
+ .covers{grid-template-columns:1fr}
+ .covers>div,.covers>div:nth-child(even){border-left:0;padding-left:0;border-top:1px solid var(--line)}
+ .covers>div:first-child{border-top:0}
+}
