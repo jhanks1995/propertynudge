@@ -176,6 +176,48 @@ footer a{color:var(--pale)}
 @media(max-width:800px){.tiers{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}.tier-popular{padding-top:36px}}
 @media(max-width:640px){#price{padding:40px 0 56px}.calc{padding:18px 16px}.calc input{min-height:48px}}
 </style>
+<style>
+/* four pillars conversion upgrade (preview 2026-12-13) */
+.pillar-grid{margin-top:40px}
+.pillar{padding:28px 28px 26px}
+.pillar b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;background:linear-gradient(180deg,#4fb0ea,#2f8fd3);box-shadow:0 6px 16px -6px rgba(47,134,200,.6);margin-bottom:14px;font-size:1rem}
+.pillar h3{font-size:1.2rem}
+.pillar p+p{margin-top:10px}
+.pillar a{font-weight:600;text-decoration:none}
+#pillars .wrap,#year .wrap{max-width:960px}
+.hero-sub{max-width:640px;color:#2b3340;font-weight:500}
+.hero-local{max-width:620px;margin:14px auto 0;color:#2b3340;font-size:1.02rem;line-height:1.5;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 18px;justify-content:center;align-items:center;margin-top:34px}
+.ctas .btn{margin-top:0}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem;box-shadow:0 0 0 1px rgba(15,23,32,.14)}
+.btn2:hover{background:#fff;color:var(--deep)}
+@media(max-width:640px){.ctas{flex-direction:column;gap:12px}.ctas .btn,.btn2{width:100%;max-width:340px}}
+.year{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.year li{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;box-shadow:0 0 0 1px var(--line),0 12px 32px -14px rgba(15,23,32,.12)}
+.year .when{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.year h3{margin:14px 0 6px;font-size:1.08rem;line-height:1.25}
+.year p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
+.year-note{max-width:620px;margin:22px auto 0;color:var(--muted);font-size:1rem}
+@media(max-width:900px){.year{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.year{grid-template-columns:1fr}}
+.boundary{max-width:760px;margin:0 auto;padding:30px 30px 26px;background:#eef6fc;border-radius:22px;text-align:left;box-shadow:0 0 0 1px var(--line)}
+.boundary h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:12px;line-height:1.15}
+.boundary p,.boundary li{color:#2b3340;font-size:1.04rem}
+.boundary p{margin:0}
+.boundary ul{padding-left:22px;margin:12px 0 0}
+.boundary li{padding:4px 0}
+.callout{max-width:760px;margin:20px auto 0;padding:26px 30px;border-radius:22px;background:radial-gradient(ellipse 60% 90% at 50% 0%,rgba(68,166,227,.3),transparent 70%),linear-gradient(180deg,#141b26,#0b1018);color:#fff;text-align:left}
+.callout h3{margin:0 0 8px;font-size:1.3rem;color:#fff}
+.callout p{margin:0;color:#c9d6e3;font-size:1.04rem}
+.callout a{color:var(--pale);font-weight:700}
+.annual{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.annual>h3{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.03em;margin:0;color:var(--ink)}
+.annual .alead{max-width:620px;margin:12px auto 0;color:var(--muted);font-size:1.08rem}
+.tier-save{margin:10px 0 0;color:var(--deep);font-weight:600;font-size:.95rem}
+.sign-opts{margin:14px 0 16px;padding-left:22px}
+.sign-opts li{padding:5px 0}
+@media(max-width:640px){.boundary{padding:24px 20px 20px}.callout{padding:22px 20px}.pillar{padding:24px 22px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
@@ -212,13 +254,23 @@ footer a{color:var(--pale)}
 <p class="tier-example">8 properties = £79.92 a month</p>
 </article>
 </div>
-<p class="tier-terms">Monthly standing order. 30 days' notice to stop, and you stay in charge. Everything is included.</p>
+<p class="tier-terms">Monthly standing order. 30 days' notice to stop, no long lock-in contract, and you stay in charge. Everything is included. For landlords with rental properties in England.</p>
 <div class="calc">
 <label for="props">How many properties do you have?</label>
 <input id="props" name="props" type="number" min="1" max="99" step="1" inputmode="numeric" value="1" aria-describedby="calc-out">
 <p class="calc-out" id="calc-out" aria-live="polite">1 property at £14.99 each is £14.99 a month.</p>
 </div>
-<a class="btn" href="/sign-up/">Sign up</a>
+<div class="annual">
+<h3>Prefer to pay once a year?</h3>
+<p class="alead">It's optional. Pay annually and get 12 months for the price of 10. Monthly standing order stays the default.</p>
+<div class="tiers">
+<article class="tier"><h3>1 to 2 properties</h3><p class="tier-price">£149.90</p><p class="tier-per">per property, per year</p><p class="tier-example">2 properties = £299.80 a year</p><p class="tier-save">You keep £29.98 per property</p></article>
+<article class="tier tier-popular"><p class="tier-badge">Most popular</p><h3>3 to 5 properties</h3><p class="tier-price">£109.90</p><p class="tier-per">per property, per year</p><p class="tier-example">4 properties = £439.60 a year</p><p class="tier-save">You keep £21.98 per property</p></article>
+<article class="tier"><h3>6 or more properties</h3><p class="tier-price">£99.90</p><p class="tier-per">per property, per year</p><p class="tier-example">8 properties = £799.20 a year</p><p class="tier-save">You keep £19.98 per property</p></article>
+</div>
+<p class="tier-terms">One payment a year instead of twelve. The same 30 days' notice applies, and if you stop part way through the year, we refund the full months you've paid for but not used. An HMO still counts as one property. Choose annual when we send your payment details.</p>
+</div>
+<a class="btn" href="/sign-up/">Start in 60 seconds</a>
 <div class="agentbox"><h3>Already paying an agent?</h3><p>Most full management fees are up to 15% of the rent, so they rise when the rent does. On a £1,000 a month let, that can be well over £1,000 a year. Property Nudge is from £9.99 to £14.99 per property, per month, with a lower rate on every property once you reach that band. An HMO counts as one property.</p><p>You don't even need to find tenants yourself. Keep your agent for a one-off tenant find, then self-manage with Property Nudge supporting the admin. We contact you before each certificate and licence date is due, so nothing slips. When something's due, we can also point you to registered local trades, like Gas Safe engineers, qualified electricians and EPC assessors, who can get the work done. We don't manage tenants, repairs or rent.</p><p><a href="/savings/">Work out your own saving with the savings calculator</a></p></div>
 </div></section>
 <section id="savings"><div class="wrap">
@@ -262,7 +314,26 @@ footer a{color:var(--pale)}
 <div><h3>Do you give legal advice?</h3><p>No. Our updates are general information with links to GOV.UK.</p></div>
 <div><h3>How do the rates work?</h3><p>The lower rate applies to every property once you reach that band, not just the extra ones. An HMO counts as one property, whatever the number of rooms.</p></div>
 <div><h3>Is there a free month?</h3><p>No. You pay the monthly rate from the start, with 30 days' notice to stop.</p></div>
-<div><h3>Can I stop?</h3><p>Yes, any time with 30 days' notice.</p></div>
+<div><h3>Can I pay once a year?</h3><p>Yes, if you prefer. Annual payment is optional and is 12 months for the price of 10: £149.90 per property for 1 to 2 properties, £109.90 per property for 3 to 5 and £99.90 per property for 6 or more.</p></div>
+<div><h3>Can I stop?</h3><p>Yes, any time with 30 days' notice. If you pay annually, we refund the full months you've paid for but not used.</p></div>
+<div><h3>Do you cover Wales, Scotland and Northern Ireland?</h3><p>No. We support landlords with rental properties in England only, as the rules differ elsewhere.</p></div>
+</div>
+</div></section>
+<section id="boundary"><div class="wrap">
+<div class="boundary">
+<h2>What Property Nudge does, and where we draw the line.</h2>
+<p>We're a property administration and compliance support service for self-managing landlords in England. That's the whole job, and we keep to it.</p>
+<ul>
+<li><strong>England only.</strong> Wales, Scotland and Northern Ireland have their own rules, so we can't support lets there.</li>
+<li><strong>Not a letting agent.</strong> We don't find tenants, collect rent, manage tenants or arrange repairs.</li>
+<li><strong>No legal, tax or financial advice.</strong> We give practical admin help and plain-English summaries, and we'll tell you straight if something needs a solicitor, surveyor or letting agent.</li>
+<li><strong>Calls are not recorded.</strong></li>
+<li><strong>You stay legally responsible</strong> for meeting your landlord obligations and for checking any contractor you instruct.</li>
+</ul>
+</div>
+<div class="callout">
+<h3>Questions before you sign up?</h3>
+<p>Email us at <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>. Whether you have one rental flat or a small portfolio, we're happy to talk through how we can support you.</p>
 </div>
 </div></section>
 <footer><div class="wrap">

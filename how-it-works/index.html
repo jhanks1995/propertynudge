@@ -144,6 +144,48 @@ footer a{color:var(--pale)}
 .shot{margin:36px auto 8px;max-width:640px}
 .shot img{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 0 0 1px var(--line),0 12px 32px -12px rgba(15,23,32,.14)}
 </style>
+<style>
+/* four pillars conversion upgrade (preview 2026-12-13) */
+.pillar-grid{margin-top:40px}
+.pillar{padding:28px 28px 26px}
+.pillar b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;background:linear-gradient(180deg,#4fb0ea,#2f8fd3);box-shadow:0 6px 16px -6px rgba(47,134,200,.6);margin-bottom:14px;font-size:1rem}
+.pillar h3{font-size:1.2rem}
+.pillar p+p{margin-top:10px}
+.pillar a{font-weight:600;text-decoration:none}
+#pillars .wrap,#year .wrap{max-width:960px}
+.hero-sub{max-width:640px;color:#2b3340;font-weight:500}
+.hero-local{max-width:620px;margin:14px auto 0;color:#2b3340;font-size:1.02rem;line-height:1.5;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 18px;justify-content:center;align-items:center;margin-top:34px}
+.ctas .btn{margin-top:0}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem;box-shadow:0 0 0 1px rgba(15,23,32,.14)}
+.btn2:hover{background:#fff;color:var(--deep)}
+@media(max-width:640px){.ctas{flex-direction:column;gap:12px}.ctas .btn,.btn2{width:100%;max-width:340px}}
+.year{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.year li{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;box-shadow:0 0 0 1px var(--line),0 12px 32px -14px rgba(15,23,32,.12)}
+.year .when{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.year h3{margin:14px 0 6px;font-size:1.08rem;line-height:1.25}
+.year p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
+.year-note{max-width:620px;margin:22px auto 0;color:var(--muted);font-size:1rem}
+@media(max-width:900px){.year{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.year{grid-template-columns:1fr}}
+.boundary{max-width:760px;margin:0 auto;padding:30px 30px 26px;background:#eef6fc;border-radius:22px;text-align:left;box-shadow:0 0 0 1px var(--line)}
+.boundary h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:12px;line-height:1.15}
+.boundary p,.boundary li{color:#2b3340;font-size:1.04rem}
+.boundary p{margin:0}
+.boundary ul{padding-left:22px;margin:12px 0 0}
+.boundary li{padding:4px 0}
+.callout{max-width:760px;margin:20px auto 0;padding:26px 30px;border-radius:22px;background:radial-gradient(ellipse 60% 90% at 50% 0%,rgba(68,166,227,.3),transparent 70%),linear-gradient(180deg,#141b26,#0b1018);color:#fff;text-align:left}
+.callout h3{margin:0 0 8px;font-size:1.3rem;color:#fff}
+.callout p{margin:0;color:#c9d6e3;font-size:1.04rem}
+.callout a{color:var(--pale);font-weight:700}
+.annual{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.annual h3{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.03em;margin:0;color:var(--ink)}
+.annual .alead{max-width:620px;margin:12px auto 0;color:var(--muted);font-size:1.08rem}
+.tier-save{margin:10px 0 0;color:var(--deep);font-weight:600;font-size:.95rem}
+.sign-opts{margin:14px 0 0;padding-left:22px}
+.sign-opts li{padding:5px 0}
+@media(max-width:640px){.boundary{padding:24px 20px 20px}.callout{padding:22px 20px}.pillar{padding:24px 22px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
@@ -152,10 +194,9 @@ footer a{color:var(--pale)}
 <h1 style="margin-top:0">How it <span class="grad">works.</span></h1>
 <p class="slogan">Self manage with confidence</p>
 <ol class="steps">
-<li><b>1</b><span>Sign up with your name, email and phone number. We email you a short form for your property details and dates. Not sure of one? We'll help you find it. You don't need to send your EPC, as we look it up on the public register.</span></li>
-<li><b>2</b><span>We'll give you a friendly intro call to get to know you, go through your dates and answer any questions. It's a phone or video call, and there's nothing to book.</span></li>
-<li><b>3</b><span>We track your certificate dates and keep you up to date on regulation changes through our monthly newsletter.</span></li>
-<li><b>4</b><span>Before gas safety, EICR, EPC and other key dates are due, we email you a reminder and give you a short reminder call. When something's due, we can also point you to registered local trades, like Gas Safe engineers, qualified electricians and EPC assessors, who can get it done. Reply with the new certificate and we set the next one.</span></li>
+<li><b>1</b><span><strong>Sign up in under a minute.</strong> Just your name, email and phone number. No certificate dates needed up front, and no software or app to learn.</span></li>
+<li><b>2</b><span><strong>Forward what you have, and we do the admin.</strong> Forward your existing certificates to <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>, reply with your property address and any dates you know, or give us permission to contact your tenant-find agent. You don't need to send your EPC, as we look it up on the public GOV.UK register ourselves. Then we'll give you a friendly 10-minute intro call to go through your dates and answer any questions. It's a phone or video call, and there's nothing to book.</span></li>
+<li><b>3</b><span><strong>Stay ahead every month, not just once a year.</strong> You get our monthly newsletter on what's changing, and you can ask us a compliance question any time. Before each key date we send an early email and a short, unrecorded phone call. When something's due, we can point you to registered local trades, like Gas Safe engineers, qualified electricians and EPC assessors. Reply with the new certificate and we set the next reminder.</span></li>
 </ol>
 <div class="shot"><picture>
 <source type="image/webp" srcset="/images/landlord-reminder-640.webp 640w, /images/landlord-reminder.webp 1152w" sizes="(max-width:700px) calc(100vw - 48px), 640px">
@@ -164,6 +205,17 @@ footer a{color:var(--pale)}
 </picture></div>
 <div class="sample"><p class="slabel">A sample reminder</p><div class="mail"><div class="mh"><span>From</span> Property Nudge &lt;jack@propertynudge.uk&gt;<br><span>Subject</span> <b>Gas safety check due in 30 days: 14 Example Road, Ringwood</b></div><div class="mb"><p>Dear Sam,</p><p>This is your one-month reminder: the gas safety record for 14 Example Road, Ringwood runs out on 12 December. If you have already booked the engineer, wonderful. Just reply with the date and we will not chase you.</p><p><b>What to do:</b></p><ol><li>Book a Gas Safe registered engineer for the annual gas safety check.</li><li>Let your tenant know the date and time.</li><li>Give your tenant a copy of the new record within 28 days of the check.</li><li>Send us a copy by replying to this email. We will log it and set your next reminder.</li></ol><p>Jack<br>Property Nudge</p></div></div><p class="sfine">Example only. Every reminder uses the dates on your own properties.</p></div>
 
+</div></section>
+<section id="year"><div class="wrap">
+<h2>What a year with Property Nudge looks like.</h2>
+<p class="lead">An example year. Yours follows your own dates, and we're in touch every month in between.</p>
+<ol class="year">
+<li><span class="when">Month 1</span><h3>Onboarding and EPC lookup</h3><p>You forward what you have. We log every date, look up your EPC on the public GOV.UK register and give you a friendly intro call.</p></li>
+<li><span class="when">Month 4</span><h3>Rule update briefing and Q&amp;A</h3><p>We brief you on what has changed for landlords in England, and answer your questions in plain English.</p></li>
+<li><span class="when">Month 10</span><h3>Early renewal reminder and trade intro</h3><p>We email you early, well before a certificate runs out, and can introduce you to a registered local trade to get it done.</p></li>
+<li><span class="when">Month 11</span><h3>Short reminder call</h3><p>A short call before the date to check the new certificate is booked. Once you send it over, we log it and set the next reminder.</p></li>
+</ol>
+<p class="year-note">Every month also brings our landlord newsletter, and you can email us a compliance question at any time.</p>
 </div></section>
 <section class="grey"><div class="wrap">
 <h2>What you get.</h2>
@@ -191,7 +243,24 @@ footer a{color:var(--pale)}
 <h2>Who it's for.</h2>
 <div class="cards who"><div class="card"><svg class="wico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><h3>Landlords managing their own lets</h3><p>You self-manage and want the dates and admin handled for you.</p></div><div class="card"><svg class="wico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>New landlords</h3><p>Starting out and not sure what is due, or when.</p></div><div class="card"><svg class="wico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><h3>Landlords running HMOs</h3><p>More certificates and a licence to track, for the same per-property rate, whatever the number of rooms. <a href="/pricing/">See pricing</a>.</p><a class="more" href="/guides/hmo-compliance-dates/">Read the HMO guide &rsaquo;</a> <a class="more" href="/hmo-checklist.pdf" target="_blank" rel="noopener">Download the HMO checklist (PDF) &rsaquo;</a></div><div class="card"><svg class="wico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg><h3>Landlords with an agent</h3><p>You don't need full management to find tenants. Use an agent's one-off tenant find service, then self-manage with Property Nudge supporting the admin for £14.99 a month, less for 3 or more. <a href="/pricing/">See pricing</a>.</p></div></div>
 </div></section>
-<section><div class="wrap"><a class="btn" style="margin-top:0" href="/sign-up/">Sign up</a></div></section>
+<section id="boundary"><div class="wrap">
+<div class="boundary">
+<h2>What Property Nudge does, and where we draw the line.</h2>
+<p>We're a property administration and compliance support service for self-managing landlords in England. That's the whole job, and we keep to it.</p>
+<ul>
+<li><strong>England only.</strong> Wales, Scotland and Northern Ireland have their own rules, so we can't support lets there.</li>
+<li><strong>Not a letting agent.</strong> We don't find tenants, collect rent, manage tenants or arrange repairs.</li>
+<li><strong>No legal, tax or financial advice.</strong> We give practical admin help and plain-English summaries, and we'll tell you straight if something needs a solicitor, surveyor or letting agent.</li>
+<li><strong>Calls are not recorded.</strong></li>
+<li><strong>You stay legally responsible</strong> for meeting your landlord obligations and for checking any contractor you instruct.</li>
+</ul>
+</div>
+<div class="callout">
+<h3>Questions before you sign up?</h3>
+<p>Email us at <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>. Whether you have one rental flat or a small portfolio, we're happy to talk through how we can support you.</p>
+</div>
+</div></section>
+<section><div class="wrap"><a class="btn" style="margin-top:0" href="/sign-up/">Start in 60 seconds</a></div></section>
 <footer><div class="wrap">
 <p class="flinks"><a href="/how-it-works/">How it works</a> &middot; <a href="/pricing/">Pricing</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/free-check/">Free compliance check</a> &middot; <a href="/events/">Local landlord events</a> &middot; <a href="/savings/">Savings calculator</a> &middot; <a href="/pricing/#cost">Risks</a> &middot; <a href="/newsletter/">Newsletter</a> &middot; <a href="/about/">About</a></p>
 <p><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></p>

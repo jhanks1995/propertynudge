@@ -115,6 +115,48 @@ input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(68,166,227,.25);ou
 #thanks h2{font-size:1.45rem;margin:0 0 10px;letter-spacing:-.02em}
 #thanks p+p{margin-top:10px}
 </style>
+<style>
+/* four pillars conversion upgrade (preview 2026-12-13) */
+.pillar-grid{margin-top:40px}
+.pillar{padding:28px 28px 26px}
+.pillar b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;background:linear-gradient(180deg,#4fb0ea,#2f8fd3);box-shadow:0 6px 16px -6px rgba(47,134,200,.6);margin-bottom:14px;font-size:1rem}
+.pillar h3{font-size:1.2rem}
+.pillar p+p{margin-top:10px}
+.pillar a{font-weight:600;text-decoration:none}
+#pillars .wrap,#year .wrap{max-width:960px}
+.hero-sub{max-width:640px;color:#2b3340;font-weight:500}
+.hero-local{max-width:620px;margin:14px auto 0;color:#2b3340;font-size:1.02rem;line-height:1.5;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 18px;justify-content:center;align-items:center;margin-top:34px}
+.ctas .btn{margin-top:0}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem;box-shadow:0 0 0 1px rgba(15,23,32,.14)}
+.btn2:hover{background:#fff;color:var(--deep)}
+@media(max-width:640px){.ctas{flex-direction:column;gap:12px}.ctas .btn,.btn2{width:100%;max-width:340px}}
+.year{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.year li{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;box-shadow:0 0 0 1px var(--line),0 12px 32px -14px rgba(15,23,32,.12)}
+.year .when{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.year h3{margin:14px 0 6px;font-size:1.08rem;line-height:1.25}
+.year p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
+.year-note{max-width:620px;margin:22px auto 0;color:var(--muted);font-size:1rem}
+@media(max-width:900px){.year{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.year{grid-template-columns:1fr}}
+.boundary{max-width:760px;margin:0 auto;padding:30px 30px 26px;background:#eef6fc;border-radius:22px;text-align:left;box-shadow:0 0 0 1px var(--line)}
+.boundary h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:12px;line-height:1.15}
+.boundary p,.boundary li{color:#2b3340;font-size:1.04rem}
+.boundary p{margin:0}
+.boundary ul{padding-left:22px;margin:12px 0 0}
+.boundary li{padding:4px 0}
+.callout{max-width:760px;margin:20px auto 0;padding:26px 30px;border-radius:22px;background:radial-gradient(ellipse 60% 90% at 50% 0%,rgba(68,166,227,.3),transparent 70%),linear-gradient(180deg,#141b26,#0b1018);color:#fff;text-align:left}
+.callout h3{margin:0 0 8px;font-size:1.3rem;color:#fff}
+.callout p{margin:0;color:#c9d6e3;font-size:1.04rem}
+.callout a{color:var(--pale);font-weight:700}
+.annual{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.annual>h3{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.03em;margin:0;color:var(--ink)}
+.annual .alead{max-width:620px;margin:12px auto 0;color:var(--muted);font-size:1.08rem}
+.tier-save{margin:10px 0 0;color:var(--deep);font-weight:600;font-size:.95rem}
+.sign-opts{margin:14px 0 16px;padding-left:22px}
+.sign-opts li{padding:5px 0}
+@media(max-width:640px){.boundary{padding:24px 20px 20px}.callout{padding:22px 20px}.pillar{padding:24px 22px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
@@ -129,7 +171,7 @@ input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(68,166,227,.25);ou
       <img class="formlogo" src="/logo.svg" alt="Property Nudge">
       <h1>Sign up to <span class="grad">Property Nudge</span></h1>
       <p class="lead">Self manage with confidence. £14.99 per property, per month, less for 3 or more, with no long contract.</p>
-      <p class="lead-sub">Just your name, phone number and email to get started. We'll email you a short form to fill in with your property details.</p>
+      <p class="lead-sub">A 30-second sign-up: just your name, email and phone number. No certificate dates needed up front.</p>
 
       <form id="signup-form" action="https://docs.google.com/forms/d/e/1FAIpQLSfgqYozNFGDo44-WiTDXIgLRdg5vMlIh2KDe4ORGlcF9bWWaQ/formResponse" method="post" novalidate>
         <div class="field">
@@ -155,7 +197,13 @@ input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(68,166,227,.25);ou
         <p class="note">We use your phone number for your intro call and short reminder calls from us, and as a contact detail for your account. We don't use it for marketing calls or texts.</p>
         <div class="next">
           <h2>What happens next</h2>
-          <p>We'll email you a short form to fill in with your property details, including addresses and certificate dates. You don't need to send your EPC, as we'll look it up on the public register. We'll also give you a friendly intro call to get to know you. After that, we'll send you the monthly standing order details. You pay £14.99 per property, per month, dropping to £10.99 for 3 to 5 properties and £9.99 for 6 or more, to the Property Nudge Ltd account, with 30 days' notice, and you can cancel at any time. Full rates are on the <a href="/pricing/">pricing</a> page. The account details will be in that later email, not on this page.</p>
+          <p>Once you've signed up, we'll email you straight away. Then getting set up is as easy as you like. Pick whichever suits you:</p>
+          <ul class="sign-opts">
+            <li>Forward your existing certificates to <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>.</li>
+            <li>Reply with your property address and any dates you know.</li>
+            <li>Give us permission to ask your tenant-find agent for the certificates they already hold.</li>
+          </ul>
+          <p>You don't need to send your EPC, as we look it up on the public GOV.UK register ourselves. We'll then give you a friendly 10-minute intro call to go through your dates, and send you the monthly standing order details. You pay £14.99 per property, per month, dropping to £10.99 for 3 to 5 properties and £9.99 for 6 or more, to the Property Nudge Ltd account, with 30 days' notice, and you can cancel at any time. If you'd rather pay once a year, you can choose 12 months for the price of 10. Full rates are on the <a href="/pricing/">pricing</a> page. The account details will be in that later email, not on this page. We support landlords with rental properties in England.</p>
         </div>
         <button class="btn" type="submit">Sign up</button>
       </form>
@@ -163,7 +211,7 @@ input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(68,166,227,.25);ou
       <div id="thanks" hidden>
         <div class="tick" aria-hidden="true">&#10003;</div>
         <h2>Thank you for signing up to Property Nudge.</h2>
-        <p>We'll email you a short form to fill in with your property details. After that, we'll send you the monthly standing order details. You pay £14.99 per property, per month, dropping to £10.99 for 3 to 5 properties and £9.99 for 6 or more, to the Property Nudge Ltd account, with 30 days' notice, and you can cancel at any time. Full rates are on the <a href="/pricing/">pricing</a> page. The account details will be in that later email, not on this page.</p>
+        <p>We'll email you shortly. The easiest way to get set up is to forward your existing certificates to <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>, reply with your property address, or give us permission to ask your tenant-find agent. We'll look up your EPC on the public GOV.UK register ourselves, then give you a friendly 10-minute intro call and send the monthly standing order details. You pay £14.99 per property, per month, dropping to £10.99 for 3 to 5 properties and £9.99 for 6 or more, with 30 days' notice, and you can cancel at any time. Annual payment is optional, at 12 months for the price of 10. Full rates are on the <a href="/pricing/">pricing</a> page.</p>
       </div>
     </div>
   </div>
