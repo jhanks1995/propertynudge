@@ -430,3 +430,14 @@ b,strong{font-weight:600}
 .sc-save .big,.big,.tier-price,.ptable td.pr,.stake .amt{font-weight:500}
 .site-foot b{font-weight:700}
 @media(min-width:981px){.sp-head .to{white-space:nowrap}}
+
+/* Hero tick list replacing the sample note (13 Dec 2026) */
+.hero-ticks{margin-top:14px;background:var(--linen);border:1px solid var(--line);border-radius:8px;padding:18px 24px 20px}
+.hero-ticks .hte{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);font-weight:600;margin:0 0 10px}
+.hero-ticks ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.hero-ticks li{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line)}
+.hero-ticks li:nth-child(-n+2){border-top:0}
+.hero-ticks svg{flex:none;margin-top:3px}
+.hero-ticks b{display:block;font-weight:600;font-size:.96rem;color:var(--ink);line-height:1.35}
+.hero-ticks small{display:block;font-size:.82rem;color:var(--stone);line-height:1.45;margin-top:2px}
+@media(max-width:640px){.hero-ticks{padding:16px 18px 12px}.hero-ticks ul{grid-template-columns:1fr}.hero-ticks li:nth-child(2){border-top:1px solid var(--line)}}
