@@ -139,18 +139,44 @@ footer a{color:var(--pale)}
 .privacy li{padding:3px 0}
 .privacy a{color:var(--deep)}
 </style>
+<style>
+.sumcard{margin:8px 0 28px;padding:24px 26px 18px;background:#eef6fc;border-radius:20px;box-shadow:0 0 0 1px var(--line)}
+.privacy .sumcard h2{margin:0 0 10px;font-size:1.25rem}
+.privacy .sumcard ul{margin:0}
+.privacy .sumcard li{padding:5px 0}
+.legal-tools{margin:0 0 14px;display:flex;justify-content:flex-end}
+.legal-tools button{font:inherit;font-size:.95rem;font-weight:600;color:var(--deep);background:transparent;border:1px solid rgba(31,120,189,.35);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer}
+.legal-tools button:hover{background:#eef6fc}
+details.clause{border-top:1px solid var(--line)}
+details.clause:last-of-type{border-bottom:1px solid var(--line)}
+details.clause summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:14px 4px;font-size:1.2rem;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+details.clause summary::-webkit-details-marker{display:none}
+details.clause summary::after{content:"+";flex:none;font-size:1.6rem;font-weight:400;color:var(--deep);line-height:1}
+details.clause[open] summary::after{content:"\2212"}
+details.clause summary:focus-visible{outline:3px solid var(--pale);outline-offset:2px;border-radius:8px}
+details.clause .body{padding:0 4px 18px}
+@media(max-width:640px){details.clause summary{font-size:1.1rem}.sumcard{padding:20px 18px 14px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
-<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
+<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
 <section class="privacy"><div class="wrap">
 <h1>Terms of service</h1>
 <p>These terms set out what Property Nudge does for you, what we don't do, and how the agreement works. Please read them before you sign up. If anything isn't clear, just email us.</p>
 
-<h2>1. Who we are</h2>
+<div class="sumcard"><h2>Plain-English summary</h2>
+<ul>
+<li>We track your certificate dates, remind you by email and a short call, answer your compliance questions in plain English, and can introduce registered local trades. If we ever receive a referral fee, we tell you before we make the introduction.</li>
+<li>We are not a letting agent or a legal adviser, and we support landlords with rental properties in England only. Legal responsibility for meeting your obligations stays with you.</li>
+<li>You pay by monthly standing order, or choose the optional annual payment of 12 months for the price of 10. Either of us can end the agreement with 30 days' notice, and consumers also have a 14 day cancellation right.</li>
+<li>Calls are never recorded, and we never sell your contact details. The full terms are below, one section at a time.</li>
+</ul></div>
+<div class="legal-tools"><button type="button" id="toggleall" aria-expanded="false">Open all sections</button></div>
+<details class="clause"><summary>1. Who we are</summary><div class="body">
 <p>Property Nudge Ltd is a private limited company registered in England and Wales, company number 17565393. We are your personal compliance partner for self-managing landlords. You can contact us at <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>.</p>
-
-<h2>2. What we do</h2>
+</div></details>
+<details class="clause"><summary>2. What we do</summary><div class="body">
 <ul>
 <li><strong>Track your dates and remind you.</strong> We track the expiry dates of the compliance documents you give us, such as gas safety, EICR, EPC and licensing, and remind you ahead of renewal by email, plus a short reminder call from us.</li>
 <li><strong>Call you.</strong> When you join, we'll give you a friendly intro call to get to know you. After that, we'll give you short reminder calls about your upcoming dates. We'll call you on the phone number you give at sign-up, so there's nothing to book. Calls are not recorded.</li>
@@ -160,8 +186,8 @@ footer a{color:var(--pale)}
 <li><strong>Look after your data.</strong> We keep your data secure and confidential, handle it in line with UK GDPR and our <a href="/privacy/">privacy notice</a>, and never sell your contact details.</li>
 </ul>
 <p>Calls are by phone or video and cover your compliance dates, certificates, general updates on the rules for landlords in England, and introductions to local trades. They are not for tenant disputes, rent chasing or emergency repairs.</p>
-
-<h2>3. What we don't do</h2>
+</div></details>
+<details class="clause"><summary>3. What we don't do</summary><div class="body">
 <ul>
 <li><strong>England only.</strong> We support landlords with rental properties in England. Wales, Scotland and Northern Ireland have different rules, so we can't support lets there.</li>
 <li><strong>No legal, tax or financial advice.</strong> We give practical admin help and plain-English general summaries of the rules. We don't give regulated legal advice. You remain responsible for checking your own obligations, or for asking a qualified solicitor about things like possession notices, tenancy disputes or complex licensing.</li>
@@ -170,38 +196,39 @@ footer a{color:var(--pale)}
 <li><strong>Trades introductions are goodwill only.</strong> Any introduction to a tradesperson is made as a goodwill gesture. You agree the work, contract and pay the tradesperson directly. We are not responsible for their work, price, availability or sign-offs. If Property Nudge ever receives a referral fee from a business we introduce you to, we will tell you before we make the introduction.</li>
 <li><strong>No physical checks.</strong> We rely on the documents and dates you give us. We don't inspect your property, test alarms or verify the findings in an engineer's report.</li>
 </ul>
-
-<h2>4. Keeping your information accurate</h2>
+</div></details>
+<details class="clause"><summary>4. Keeping your information accurate</summary><div class="body">
 <p>Your reminders are only as accurate as the certificates and dates you share with us. Please tell us if a tenancy changes, or if you renew a certificate or arrange a check yourself, so we can keep your record up to date.</p>
-
-<h2>5. Prices and payment</h2>
+</div></details>
+<details class="clause"><summary>5. Prices and payment</summary><div class="body">
 <p>Our prices are shown on the <a href="/pricing/">pricing page</a>. You pay monthly by standing order. We'll email you the payment details after you sign up.</p>
 <p>If you prefer, you can choose to pay once a year instead. Annual payment is optional and is 12 months for the price of 10 (£149.90 per property for 1 to 2 properties, £109.90 per property for 3 to 5 properties and £99.90 per property for 6 or more). The service, the 30 days' notice and everything else in these terms stay the same.</p>
-
-<h2>6. Your right to cancel within 14 days</h2>
+</div></details>
+<details class="clause"><summary>6. Your right to cancel within 14 days</summary><div class="body">
 <p>Most landlords sign up as consumers. If you sign up online or by email, you have the right to cancel within 14 days of signing up, under the Consumer Contracts Regulations 2013, without giving a reason. To cancel, just email us at <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a> and tell us you'd like to cancel. If you've already paid for that period, we'll refund you within 14 days of hearing from you.</p>
 <p>Nothing in these terms affects your statutory rights as a consumer.</p>
-
-<h2>7. Landlords trading through a limited company</h2>
+</div></details>
+<details class="clause"><summary>7. Landlords trading through a limited company</summary><div class="body">
 <p>If you sign up as a limited company, you are a business customer. The 14-day cooling-off right in section 6 applies to consumers, but you can still cancel at any time under section 8.</p>
-
-<h2>8. Cancelling after that</h2>
+</div></details>
+<details class="clause"><summary>8. Cancelling after that</summary><div class="body">
 <p>Either of us can end the agreement at any time by giving 30 days' notice, by email. If you pay annually, we'll refund the full months you've paid for but not used after your notice ends, worked out as one twelfth of your annual payment for each month.</p>
 <p>When the agreement ends, we'll email you a copy of the records we hold for you. We then delete them after 30 days, except for anything we're required by law to keep, as explained in our <a href="/privacy/">privacy notice</a>.</p>
-
-<h2>9. Our liability</h2>
+</div></details>
+<details class="clause"><summary>9. Our liability</summary><div class="body">
 <p>We will provide the service with reasonable care and skill. Where the law allows, our total liability to you under this agreement is limited to the fees you paid us in the 12 months before the claim.</p>
 <p>Nothing in these terms limits or excludes our liability for death or personal injury caused by our negligence, for fraud or fraudulent misrepresentation, or for anything else that cannot be limited or excluded by law.</p>
 <p>We are not responsible for losses caused by information that was incomplete, inaccurate or sent to us late, or by things outside our reasonable control.</p>
-
-<h2>10. Changes to these terms</h2>
+</div></details>
+<details class="clause"><summary>10. Changes to these terms</summary><div class="body">
 <p>We may update these terms from time to time, for example if the service or the law changes. We'll post the updated version on this page and tell current clients by email about any significant change.</p>
-
-<h2>11. Governing law</h2>
+</div></details>
+<details class="clause"><summary>11. Governing law</summary><div class="body">
 <p>These terms are governed by the law of England and Wales. If you're a consumer living in Scotland or Northern Ireland, you can also bring proceedings in your local courts.</p>
-
-<h2>Contact</h2>
+</div></details>
+<details class="clause"><summary>Contact</summary><div class="body">
 <p>Property Nudge Ltd, company number 17565393, England and Wales. Email <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>.</p>
+</div></details>
 <p class="updated" style="margin-top:32px">Last updated 13 December 2026</p>
 </div></section>
 <footer><div class="wrap">
@@ -210,5 +237,12 @@ footer a{color:var(--pale)}
 <p>Property Nudge</p>
 <p>Property Nudge Ltd, registered in England and Wales, company number 17565393.</p>
 </div></footer>
+<script>
+(function(){var b=document.getElementById('toggleall');if(!b)return;var d=document.querySelectorAll('details.clause');
+function sync(){var all=[].every.call(d,function(x){return x.open});b.textContent=all?'Close all sections':'Open all sections';b.setAttribute('aria-expanded',all?'true':'false');}
+b.addEventListener('click',function(){var all=[].every.call(d,function(x){return x.open});[].forEach.call(d,function(x){x.open=!all});sync();});
+[].forEach.call(d,function(x){x.addEventListener('toggle',sync)});
+})();
+</script>
 </body>
 </html>

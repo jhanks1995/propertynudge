@@ -139,20 +139,46 @@ footer a{color:var(--pale)}
 .privacy li{padding:3px 0}
 .privacy a{color:var(--deep)}
 </style>
+<style>
+.sumcard{margin:8px 0 28px;padding:24px 26px 18px;background:#eef6fc;border-radius:20px;box-shadow:0 0 0 1px var(--line)}
+.privacy .sumcard h2{margin:0 0 10px;font-size:1.25rem}
+.privacy .sumcard ul{margin:0}
+.privacy .sumcard li{padding:5px 0}
+.legal-tools{margin:0 0 14px;display:flex;justify-content:flex-end}
+.legal-tools button{font:inherit;font-size:.95rem;font-weight:600;color:var(--deep);background:transparent;border:1px solid rgba(31,120,189,.35);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer}
+.legal-tools button:hover{background:#eef6fc}
+details.clause{border-top:1px solid var(--line)}
+details.clause:last-of-type{border-bottom:1px solid var(--line)}
+details.clause summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:14px 4px;font-size:1.2rem;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+details.clause summary::-webkit-details-marker{display:none}
+details.clause summary::after{content:"+";flex:none;font-size:1.6rem;font-weight:400;color:var(--deep);line-height:1}
+details.clause[open] summary::after{content:"\2212"}
+details.clause summary:focus-visible{outline:3px solid var(--pale);outline-offset:2px;border-radius:8px}
+details.clause .body{padding:0 4px 18px}
+@media(max-width:640px){details.clause summary{font-size:1.1rem}.sumcard{padding:20px 18px 14px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
-<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
+<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
 <section class="privacy"><div class="wrap">
 <h1>Privacy notice</h1>
 <p class="updated"><strong>Last updated:</strong> 13 December 2026</p>
 
-<h2>Who we are</h2>
+<div class="sumcard"><h2>Plain-English summary</h2>
+<ul>
+<li>We hold the details you give us, such as your name, email, phone number, property addresses and certificate dates, so we can run the service.</li>
+<li>We never sell your information, and calls are not recorded.</li>
+<li>We use Titan Mail (via 123 Reg) and Google (Gmail, Drive and Sheets) for email and records, and GitHub Pages hosts this website. Some of that information may be stored or accessed in the US.</li>
+<li>You can ask for a copy of your information, or ask us to correct or delete it, at jack@propertynudge.uk. You can also complain to the Information Commissioner's Office. The full notice is below, one section at a time.</li>
+</ul></div>
+<div class="legal-tools"><button type="button" id="toggleall" aria-expanded="false">Open all sections</button></div>
+<details class="clause"><summary>Who we are</summary><div class="body">
 <p>Property Nudge Ltd is a property administration service and a personal compliance partner for self-managing landlords. We contact landlords by email, and by phone or video call, before their gas safety, EICR, EPC and other certificate dates are due, and we give each landlord a friendly intro call when they join. We do not let, sell or manage property, and we do not give legal advice.</p>
 <p>We are a private limited company registered in England and Wales, company number 17565393. Our registered office is 27 Holm Close, Ringwood, BH24 1TD. You can contact us at <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>.</p>
 <p>We are the controller for the information described in this notice. We do not have a data protection officer. If you have a question about this notice or about your information, email us at the address above.</p>
-
-<h2>The information we hold</h2>
+</div></details>
+<details class="clause"><summary>The information we hold</summary><div class="body">
 <p><strong>Clients.</strong> If you use our service, we hold your name, email address and phone number, property addresses, certificate and inspection dates, and any certificates or messages you send us so we can run the service. We use your phone number for your intro call and short reminder calls, and as a contact detail for your account, not for marketing calls or texts. Calls are not recorded. If you ask us to, we may also hold the name and contact details of your letting or managing agent, and contact that agent, to collect compliance documents and dates for your property. Certificates can include an engineer’s name or, occasionally, a tenant’s details. Please do not send passports, identity documents or medical information. We need accurate contact details and dates to provide reminders. If you do not provide them, we may not be able to provide the service.</p>
 <p><strong>Enquiries and checklist requests.</strong> If you email us with a question or ask for our free checklist, we hold your name, email address and the content of your message so we can reply.</p>
 <p><strong>Referral partners.</strong> If we are in touch with you as a trade or professional contact, we hold your business name, contact details and notes of our correspondence.</p>
@@ -165,8 +191,8 @@ footer a{color:var(--pale)}
 <p>We take this from the public Companies House register. We use it only to send marketing about our own service. The lawful basis is our legitimate interests in telling relevant local companies about Property Nudge. We do not sell this information or share it with anyone else for their marketing.</p>
 <p><strong>Business email to landlord companies.</strong> We may also email a limited company at the business email address it publishes on its own website, to tell it about our service. You can reply ‘no thanks’ at any time and we won’t email again.</p>
 <p>If we do not hear from you, we delete the working record within 12 months. If you ask us not to write again, we keep a minimal suppression entry indefinitely so we can honour that request. To opt out, email “no thanks” to <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>.</p>
-
-<h2>Why we use information</h2>
+</div></details>
+<details class="clause"><summary>Why we use information</summary><div class="body">
 <ul>
 <li>To reply to enquiries and provide the reminder service: our basis is contract, or steps you ask us to take before a contract, where you are the customer. For company contacts, joint landlords or nominated recipients who are not the contracting party, we rely on legitimate interests in delivering the requested service.</li>
 <li>To bill and keep accounts: contract and, where the law requires records, legal obligation.</li>
@@ -175,8 +201,8 @@ footer a{color:var(--pale)}
 <li>To write to company directors at a registered office, or email a limited company at its published business address, about our service: legitimate interests, as set out above.</li>
 </ul>
 <p>We do not sell personal information. We do not make solely automated decisions that have legal or similarly significant effects.</p>
-
-<h2>Who we share it with</h2>
+</div></details>
+<details class="clause"><summary>Who we share it with</summary><div class="body">
 <p>We use these services to run the business:</p>
 <ul>
 <li>Titan Mail (via 123 Reg) and Google (Gmail), for email at jack@propertynudge.uk, and Google to store documents and records in Google Drive and Google Sheets</li>
@@ -184,11 +210,11 @@ footer a{color:var(--pale)}
 </ul>
 <p>We may also share information with a bank if we receive a payment, with a professional adviser such as an accountant, solicitor or insurer where we need their help, or with a public authority if the law requires it.</p>
 <p>We do not routinely send your documents to tenants, tradespeople, agents or councils. If you ask us to share information with someone else, we will check that we have authority to do so.</p>
-
-<h2>International transfers</h2>
+</div></details>
+<details class="clause"><summary>International transfers</summary><div class="body">
 <p>Google and GitHub are based in the United States, so your information may be stored or accessed in the US and other countries outside the UK. We have not yet separately confirmed which Google account edition we use, or the exact legal safeguard that applies to those transfers. You can email us if you want more detail, and we will update this notice when that is confirmed.</p>
-
-<h2>How long we keep it</h2>
+</div></details>
+<details class="clause"><summary>How long we keep it</summary><div class="body">
 <ul>
 <li>Enquiries that do not become a service: 12 months after the last meaningful contact, then we delete them unless we need to keep something for a dispute or a legal duty.</li>
 <li>Client contact details, property dates and certificate copies: while we provide the service, and for 30 days afterwards so we can return or delete your documents. We do not keep every certificate for six years as a matter of course.</li>
@@ -198,16 +224,17 @@ footer a{color:var(--pale)}
 <li>Marketing choices and opt-outs: we keep a minimal record of an opt-out for as long as we need it to honour your request.</li>
 </ul>
 <p>Backup copies may take a little longer to disappear. We will explain any justified exception if you ask us to delete your information.</p>
-
-<h2>Your rights</h2>
+</div></details>
+<details class="clause"><summary>Your rights</summary><div class="body">
 <p>You can ask us for a copy of your personal information, and ask us to correct it, delete it, restrict it or transfer it. You can object to processing that is based on legitimate interests. You have an absolute right to object to direct marketing; if you do, we will stop. Where we rely on consent, you can withdraw it at any time, without affecting earlier lawful use. Some rights have exceptions, for example where we must keep a record by law.</p>
 <p>Email <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>. We normally reply without charge and within one month. We may need to check your identity. If we hold information only on a landlord’s instructions, we will pass your request to them and help them respond.</p>
-
-<h2>Complaints</h2>
+</div></details>
+<details class="clause"><summary>Complaints</summary><div class="body">
 <p>You can also complain to the Information Commissioner’s Office, the UK regulator, at <a href="https://ico.org.uk/make-a-complaint/">https://ico.org.uk/make-a-complaint/</a>, whether or not you have complained to us first.</p>
-
-<h2>Changes</h2>
+</div></details>
+<details class="clause"><summary>Changes</summary><div class="body">
 <p>We will update this notice when our processing changes, and we will tell affected people about significant new uses before we start them.</p>
+</div></details>
 </div></section>
 <footer><div class="wrap">
 <p class="flinks"><a href="/how-it-works/">How it works</a> &middot; <a href="/pricing/">Pricing</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/free-check/">Free compliance check</a> &middot; <a href="/events/">Local landlord events</a> &middot; <a href="/savings/">Savings calculator</a> &middot; <a href="/pricing/#cost">Risks</a> &middot; <a href="/newsletter/">Newsletter</a> &middot; <a href="/about/">About</a></p>
@@ -215,5 +242,12 @@ footer a{color:var(--pale)}
 <p>Property Nudge</p>
 <p>Property Nudge Ltd, registered in England and Wales, company number 17565393.</p>
 </div></footer>
+<script>
+(function(){var b=document.getElementById('toggleall');if(!b)return;var d=document.querySelectorAll('details.clause');
+function sync(){var all=[].every.call(d,function(x){return x.open});b.textContent=all?'Close all sections':'Open all sections';b.setAttribute('aria-expanded',all?'true':'false');}
+b.addEventListener('click',function(){var all=[].every.call(d,function(x){return x.open});[].forEach.call(d,function(x){x.open=!all});sync();});
+[].forEach.call(d,function(x){x.addEventListener('toggle',sync)});
+})();
+</script>
 </body>
 </html>

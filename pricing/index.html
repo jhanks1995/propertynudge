@@ -218,10 +218,25 @@ footer a{color:var(--pale)}
 .sign-opts li{padding:5px 0}
 @media(max-width:640px){.boundary{padding:24px 20px 20px}.callout{padding:22px 20px}.pillar{padding:24px 22px}}
 </style>
+<style>
+.calmnote{padding:34px 0;background:#f3f6fa;border-top:1px solid var(--line)}
+.calmnote p{max-width:640px;margin:0 auto 8px;color:var(--muted);font-size:.98rem;line-height:1.55}
+.calmnote p:last-child{margin-bottom:0}
+.calmnote a{font-weight:600}
+.pricestrip .lead{color:#c9d6e3;max-width:600px}
+.pricestrip .ctas{margin-top:26px}
+.pricestrip .btn2{background:rgba(255,255,255,.1);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.28)}
+.pricestrip .btn2:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero h1.sleep{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.08}
+h1.sleep{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.1}
+.steps li span strong{color:var(--ink)}
+.steps li{align-items:flex-start}
+.steps li b{margin-top:2px}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
-<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl on" href="/pricing/">Pricing</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
+<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl on" href="/pricing/">Pricing</a><a class="nl" href="/free-check/">Free check</a><a class="nl" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
 <section class="visintro"><div class="wrap">
 <div class="illu"><picture>
 <source type="image/webp" srcset="/images/illustration-calendar-640.webp 640w, /images/illustration-calendar.webp 1000w" sizes="(max-width:560px) calc(100vw - 48px), 520px">
@@ -254,7 +269,7 @@ footer a{color:var(--pale)}
 <p class="tier-example">8 properties = £79.92 a month</p>
 </article>
 </div>
-<p class="tier-terms">Monthly standing order. 30 days' notice to stop, no long lock-in contract, and you stay in charge. Everything is included. For landlords with rental properties in England.</p>
+<p class="tier-terms">Monthly standing order. 30 days' notice to stop, no long lock-in contract, and you stay in charge. Everything is included, with a Property Health Check every month. For landlords with rental properties in England.</p>
 <div class="calc">
 <label for="props">How many properties do you have?</label>
 <input id="props" name="props" type="number" min="1" max="99" step="1" inputmode="numeric" value="1" aria-describedby="calc-out">
@@ -319,22 +334,8 @@ footer a{color:var(--pale)}
 <div><h3>Do you cover Wales, Scotland and Northern Ireland?</h3><p>No. We support landlords with rental properties in England only, as the rules differ elsewhere.</p></div>
 </div>
 </div></section>
-<section id="boundary"><div class="wrap">
-<div class="boundary">
-<h2>What Property Nudge does, and where we draw the line.</h2>
-<p>We're a property administration and compliance support service for self-managing landlords in England. That's the whole job, and we keep to it.</p>
-<ul>
-<li><strong>England only.</strong> Wales, Scotland and Northern Ireland have their own rules, so we can't support lets there.</li>
-<li><strong>Not a letting agent.</strong> We don't find tenants, collect rent, manage tenants or arrange repairs.</li>
-<li><strong>No legal, tax or financial advice.</strong> We give practical admin help and plain-English summaries, and we'll tell you straight if something needs a solicitor, surveyor or letting agent.</li>
-<li><strong>Calls are not recorded.</strong></li>
-<li><strong>You stay legally responsible</strong> for meeting your landlord obligations and for checking any contractor you instruct.</li>
-</ul>
-</div>
-<div class="callout">
-<h3>Questions before you sign up?</h3>
-<p>Email us at <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>. Whether you have one rental flat or a small portfolio, we're happy to talk through how we can support you.</p>
-</div>
+<section class="calmnote"><div class="wrap">
+<p>Property administration and compliance support for landlords in England. Not a letting agent or legal adviser. See <a href="/about/">About</a> and <a href="/terms/">Terms</a>.</p>
 </div></section>
 <footer><div class="wrap">
 <p class="flinks"><a href="/how-it-works/">How it works</a> &middot; <a href="/pricing/">Pricing</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/free-check/">Free compliance check</a> &middot; <a href="/events/">Local landlord events</a> &middot; <a href="/savings/">Savings calculator</a> &middot; <a href="/pricing/#cost">Risks</a> &middot; <a href="/newsletter/">Newsletter</a> &middot; <a href="/about/">About</a></p>

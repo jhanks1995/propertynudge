@@ -141,10 +141,22 @@ footer a{color:var(--pale)}
 #savings .fine{margin-top:28px;padding:14px 18px;background:#fff;border-left:4px solid var(--sky);border-radius:10px;text-align:left;color:var(--muted)}
 @media(max-width:640px){.savings{grid-template-columns:1fr}}
 </style>
+<style>
+.boundary{max-width:760px;margin:36px auto 0;padding:26px 30px 22px;background:#eef6fc;border-radius:22px;text-align:left;box-shadow:0 0 0 1px var(--line)}
+.about .boundary h2{margin-top:0;font-size:1.5rem}
+.boundary p,.boundary li{color:#2b3340;font-size:1.04rem}
+.boundary ul{padding-left:22px;margin:12px 0 0}
+.boundary li{padding:4px 0}
+.callout{max-width:760px;margin:20px auto 0;padding:26px 30px;border-radius:22px;background:radial-gradient(ellipse 60% 90% at 50% 0%,rgba(68,166,227,.3),transparent 70%),linear-gradient(180deg,#141b26,#0b1018);color:#fff;text-align:left}
+.callout h3{margin:0 0 8px;font-size:1.3rem;color:#fff}
+.callout p{margin:0;color:#c9d6e3;font-size:1.04rem}
+.callout a{color:var(--pale);font-weight:700}
+@media(max-width:640px){.boundary{padding:22px 20px 18px}.callout{padding:22px 20px}}
+</style>
 </head>
 <body>
 <div class="topban">Free compliance check: <a href="/free-check/">eight questions, instant result</a></div>
-<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/guides/">Guides</a><a class="nl" href="/free-check/">Free check</a><a class="nl on" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
+<nav class="bar"><div class="in"><a class="home" href="/"><img src="/pn-icon.png" alt="property nudge" width="50" height="50"></a><div class="r"><a class="nl" href="/how-it-works/">How it works</a><a class="nl" href="/pricing/">Pricing</a><a class="nl" href="/free-check/">Free check</a><a class="nl on" href="/about/">About</a><a class="mini" href="/sign-up/">Sign up</a></div><button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest('.bar');b.classList.toggle('open');this.setAttribute('aria-expanded',b.classList.contains('open'))"><span></span></button></div></nav>
 <section class="about"><div class="wrap">
 <div class="ahero"><img src="/jack.jpg" alt="Jack Hanks, founder of Property Nudge" width="120" height="120"><div><h1>About <span class="grad">Property Nudge</span></h1><p style="margin:6px 0 0;color:var(--muted)">Jack Hanks, Founder. Property Nudge started in Ringwood.</p><p class="slogan" style="margin-top:8px">Self manage with confidence</p></div></div>
 <h2>Our founder</h2>
@@ -154,20 +166,32 @@ footer a{color:var(--pale)}
 <p>In those jobs, Jack kept coming across the same thing. Smoke alarms that had stopped working, gas or electrical certificates that had run out, dates nobody had noticed. Usually it only came to light at a check-in or an inspection, when it was already a problem.</p>
 <p>None of those landlords were being careless. They were busy, and the dates are easy to lose track of. So in autumn 2026 Jack founded Property Nudge: your personal compliance partner for self-managing landlords. We get to know you, contact you before each certificate date and keep you up to date with the rules.</p>
 <!-- JACK TO ADD: optional specific story that made you decide to start it. Keep it anonymous. -->
-<h2>How it works behind the scenes</h2>
-<p>You send us your properties and dates. We check them back with you and keep them on record. When you join, we'll give you a friendly intro call to get to know you and go through your dates. After that, before each date is due, we email you a reminder and give you a short reminder call. When something's due, we can also point you to registered local trades, like Gas Safe engineers, qualified electricians and EPC assessors, who can get it done. When you send the new certificate, we log it and set the next reminder. Once a month you get a newsletter on what's changing.</p>
-<p>It's £14.99 per property, per month, dropping to £10.99 for 3 to 5 properties and £9.99 for 6 or more, and an HMO counts as one property. You pay by monthly standing order and can stop any time with 30 days' notice. <a href="/pricing/">See pricing</a>.</p>
-<h2>How we work</h2>
+<h2>What you get each month</h2>
+<p>Every month, Property Nudge sends each landlord a Property Health Check: a personal review of each property's compliance dates and status. It means there's visible proof of oversight every month, not only in the month a certificate runs out.</p>
+<p>Before each date is due, Property Nudge emails an early reminder and gives a short reminder call. Calls are never recorded, and there's nothing to book. Plain-English briefings explain what has changed for landlords in England and what needs no action. When a check or renewal comes up, Property Nudge helps landlords find registered local trades wherever their property is in England, with any referral fee disclosed before an introduction is made.</p>
+<p>It's £14.99 per property, per month, dropping to £10.99 for 3 to 5 properties and £9.99 for 6 or more, and an HMO counts as one property. You pay by monthly standing order, or choose the optional annual payment of 12 months for the price of 10, and you can stop any time with 30 days' notice. <a href="/pricing/">See pricing</a> or <a href="/how-it-works/">how it works</a>.</p>
+<h2>How Property Nudge works</h2>
 <ul>
-<li>Real people, not just an inbox. We call you when you join and before each key date, by phone or video.</li>
+<li>Real people, not just an inbox. Property Nudge calls you when you join and before each key date, by phone or video.</li>
 <li>No software or app to learn. No logins, nothing to download.</li>
-<li>Calls are about your compliance dates, certificates, general updates on the rules and introductions to local trades. We don't get involved in tenant disputes, rent chasing or emergency repairs.</li>
-<li>Plain English. We'll tell you what's due and what to do, without the jargon.</li>
-<li>Straight-talking. If we don't know something, we'll say so and point you to GOV.UK.</li>
-<li>Clear about what we're not. Property Nudge isn't a letting agent and doesn't give legal advice. You stay in charge of your properties.</li>
+<li>Plain English. You're told what's due and what to do, without the jargon.</li>
+<li>Straight-talking. If something isn't known, Property Nudge says so and points you to GOV.UK.</li>
 </ul>
-<p>If that sounds useful, we'd love to hear from you.</p>
-<p style="text-align:center"><a class="btn" href="/sign-up/">Sign up</a><br><a style="display:inline-block;margin-top:14px" href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a></p>
+<div class="boundary">
+<h2>Boundaries</h2>
+<ul>
+<li><strong>England only.</strong> Property Nudge is a property administration and compliance support service for landlords with rental properties in England. Wales, Scotland and Northern Ireland have their own rules.</li>
+<li><strong>Not a letting agent.</strong> Property Nudge does not manage tenants, collect rent, handle tenant disputes or arrange repairs.</li>
+<li><strong>Not solicitors.</strong> No regulated legal, tax or financial advice is given. If something needs a solicitor, surveyor or letting agent, Property Nudge will say so.</li>
+<li><strong>Calls are not recorded.</strong></li>
+<li><strong>You stay legally responsible</strong> for meeting your landlord obligations and for choosing and checking any contractor you instruct.</li>
+</ul>
+</div>
+<div class="callout">
+<h3>Questions before you sign up?</h3>
+<p>Email <a href="mailto:jack@propertynudge.uk">jack@propertynudge.uk</a>. Whether you have one rental flat or a small portfolio, Jack is happy to talk through how Property Nudge can support you.</p>
+</div>
+<p style="text-align:center"><a class="btn" href="/sign-up/">Sign up</a></p>
 <p class="sig" style="text-align:center">Jack</p>
 </div></section>
 <footer><div class="wrap">
