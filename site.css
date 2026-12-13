@@ -441,3 +441,25 @@ b,strong{font-weight:600}
 .hero-ticks b{display:block;font-weight:600;font-size:.96rem;color:var(--ink);line-height:1.35}
 .hero-ticks small{display:block;font-size:.82rem;color:var(--stone);line-height:1.45;margin-top:2px}
 @media(max-width:640px){.hero-ticks{padding:16px 18px 12px}.hero-ticks ul{grid-template-columns:1fr}.hero-ticks li:nth-child(2){border-top:1px solid var(--line)}}
+
+/* Forest green header with cream logo (preview, 13 Dec 2026) */
+.site-head{background:var(--green);border-bottom:1px solid var(--green)}
+.site-head .logo-svg g[stroke="#1D3B2A"],.site-head .logo-svg line[stroke="#1D3B2A"]{stroke:var(--paper)}
+.site-head .logo-svg line[stroke="#1D3B2A"]{stroke-opacity:.4}
+.site-head .logo-svg path[fill="#1D3B2A"]{fill:var(--paper)}
+.site-head .logo-svg path[fill="#6A6760"]{fill:#B9C4BC}
+.site-nav a{color:var(--paper)}
+.site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.site-nav a[aria-current=page]{border-bottom-color:var(--paper)}
+.site-nav .nav-mail{color:#C9D2CB}
+.site-nav .btn{background:var(--paper);color:var(--green);border-color:var(--paper)}
+.site-nav .btn:hover{background:var(--linen);color:var(--green-d);border-color:var(--linen);text-decoration:none}
+.menu-btn{border-color:rgba(247,245,240,.5);color:var(--paper)}
+.menu-btn i{background:var(--paper);box-shadow:0 -5px 0 var(--paper),0 5px 0 var(--paper)}
+.site-head a:focus-visible,.site-head button:focus-visible{outline-color:var(--paper)}
+@media(max-width:880px){
+ .site-head.open .site-nav{background:var(--green);border-bottom:1px solid rgba(247,245,240,.25)}
+ .site-head.open .site-nav a{border-bottom-color:rgba(247,245,240,.22)}
+ .site-head.open .site-nav a[aria-current=page]{border-bottom-color:rgba(247,245,240,.22);color:#fff}
+ .site-head.open .site-nav .btn{border-bottom:1px solid var(--paper);color:var(--green)}
+}
