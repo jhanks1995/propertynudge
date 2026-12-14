@@ -523,3 +523,40 @@ h1.h2{font-size:clamp(1.75rem,3.2vw,2.45rem);line-height:1.15}
 .vid-row .src{font-size:.88rem;color:var(--stone)}
 @media(max-width:900px){.vid-strip .wrap{grid-template-columns:1fr;gap:28px}.vid-row{grid-template-columns:1fr;gap:20px}}
 @media(max-width:560px){.vid-grid{grid-template-columns:1fr 1fr;gap:16px}.vid-card .vid-title{font-size:1.02rem}.vid-strip .vid-grid .vid-card video{max-height:none}}
+
+/* hook sections (Dec 2026): short hooks on the home page, detail on the deeper pages */
+.pillars .pl{margin:14px 0 0;font-size:.9rem}
+.pillars p:not(.pl){font-size:1rem;line-height:1.55}
+.why .save-stat{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:26px 0 24px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:540px}
+.why .save-stat .big{font-family:var(--serif);font-size:clamp(2.8rem,5.2vw,3.9rem);line-height:1;color:var(--green)}
+.why .save-stat small{font-size:.95rem;color:var(--stone);max-width:230px;line-height:1.45}
+.why .save-btns{margin:0}
+.why h2{margin:0 0 14px}
+.chips{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.chips a{display:block;padding:14px 22px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-family:var(--serif);font-size:1.2rem;color:var(--ink);text-decoration:none}
+.chips a:hover{border-color:var(--green);color:var(--green)}
+.pricehook{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:8px;background:var(--card);overflow:hidden}
+.pricehook li{padding:26px 28px;border-left:1px solid var(--line)}
+.pricehook li:first-child{border-left:0}
+.pricehook b{display:block;font-family:var(--serif);font-weight:500;font-size:2.3rem;line-height:1.1;color:var(--ink)}
+.pricehook span{display:block;margin-top:4px;color:var(--stone);font-size:.92rem}
+.phc .phc-head{margin-bottom:34px}
+.phc-list p{font-size:1rem}
+details.more-d{margin-top:10px}
+details.more-d summary{cursor:pointer;list-style:none;display:inline-block;font-weight:600;font-size:.92rem;color:var(--green)}
+details.more-d summary::-webkit-details-marker{display:none}
+details.more-d summary::after{content:" +"}
+details.more-d[open] summary::after{content:" \2212"}
+details.more-d>p{margin:10px 0 0}
+details.hint-d{margin:-2px 0 12px}
+details.hint-d summary{cursor:pointer;list-style:none;display:inline-block;font-size:.88rem;font-weight:600;color:var(--green)}
+details.hint-d summary::-webkit-details-marker{display:none}
+details.hint-d summary::after{content:" +"}
+details.hint-d[open] summary::after{content:" \2212"}
+details.hint-d .hint{margin:8px 0 0}
+.ph-more{margin:8px 0 0}
+@media(max-width:640px){
+.pricehook{grid-template-columns:1fr}.pricehook li{border-left:0;border-top:1px solid var(--line);padding:18px 22px}.pricehook li:first-child{border-top:0}
+.chips a{padding:12px 18px;font-size:1.1rem}
+.why .save-stat small{max-width:none}
+}
