@@ -560,3 +560,62 @@ details.hint-d .hint{margin:8px 0 0}
 .chips a{padding:12px 18px;font-size:1.1rem}
 .why .save-stat small{max-width:none}
 }
+
+/* Full-width photo hero and kitchen band (14 Dec 2026) */
+.home-hero{position:relative;isolation:isolate;overflow:hidden;padding:0;min-height:clamp(540px,76vh,780px);display:flex;align-items:center;background:#2a3328}
+.home-hero .hero-bg{position:absolute;inset:0;z-index:-2;display:block}
+.home-hero .hero-bg img{display:block;width:100%;height:100%;object-fit:cover;object-position:62% 55%}
+.home-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,30,21,.86) 0%,rgba(15,30,21,.78) 34%,rgba(15,30,21,.42) 60%,rgba(15,30,21,.12) 100%)}
+.home-hero .wrap{width:100%;display:block}
+.hero-copy{max-width:600px;padding:64px 0}
+.home-hero h1,.home-hero h1 em{color:#FBFAF6}
+.home-hero h1 em{font-style:italic}
+.home-hero .lead{color:#F1EEE6}
+.home-hero .hero-micro{color:#E9E5DB}
+.home-hero .btn{background:var(--paper);color:var(--green);border-color:var(--paper)}
+.home-hero .btn:hover{background:#fff;color:var(--green-d);border-color:#fff}
+.home-hero .btn2{color:var(--paper);border-color:rgba(247,245,240,.75);background:rgba(15,30,21,.18)}
+.home-hero .btn2:hover{background:rgba(247,245,240,.14);color:#fff;border-color:var(--paper)}
+.home-hero a:focus-visible{outline-color:var(--paper)}
+.ticks-strip{padding:0;border-top:0;background:var(--linen)}
+.ticks-strip .hero-ticks{margin:0;background:transparent;border:0;border-radius:0;padding:22px 0 22px}
+.ticks-strip .hero-ticks ul{grid-template-columns:repeat(4,1fr);gap:0}
+.ticks-strip .hero-ticks li{border-top:0;border-left:1px solid var(--line);padding:4px 0 4px 26px;align-items:center}
+.ticks-strip .hero-ticks li:first-child{border-left:0;padding-left:0}
+.ticks-strip .hte{margin:0 0 10px}
+section.kband{position:relative;isolation:isolate;overflow:hidden;padding:0;border-top:0;min-height:600px;display:flex;align-items:center;background:#3a3428}
+.kband-bg{position:absolute;inset:0;z-index:-2;background:#3a3428 url("/images/kitchen-table.jpg") 50% 62%/cover no-repeat;background-image:image-set(url("/images/kitchen-table.webp") type("image/webp"),url("/images/kitchen-table.jpg") type("image/jpeg"))}
+.kband-bg picture{display:none}
+@media(max-width:800px){.kband-bg{background-image:url("/images/kitchen-table-800.jpg");background-image:image-set(url("/images/kitchen-table-800.webp") type("image/webp"),url("/images/kitchen-table-800.jpg") type("image/jpeg"))}}
+.kband-bg picture,.kband-bg img{display:block;width:100%;height:100%}
+.kband-bg img{aspect-ratio:auto;object-fit:cover;object-position:50% 62%}
+.kband::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,26,20,.9) 0%,rgba(18,26,20,.8) 36%,rgba(18,26,20,.45) 62%,rgba(18,26,20,.15) 100%)}
+.kband .wrap{width:100%;display:block}
+.kband .wrap>div{max-width:600px;padding:88px 0}
+.kband .eyebrow{color:#DDE6D9}
+.kband h2{color:#FBFAF6}
+.kband p{color:#F1EEE6;max-width:520px}
+.kband .save-stat{border-color:rgba(247,245,240,.32)}
+.kband .save-stat .big{color:#FBFAF6}
+.kband .save-stat small{color:#E9E5DB}
+.kband .btn{background:var(--paper);color:var(--green);border-color:var(--paper)}
+.kband .btn:hover{background:#fff;color:var(--green-d)}
+.kband a:focus-visible{outline-color:var(--paper)}
+@media(max-width:980px){
+ .ticks-strip .hero-ticks ul{grid-template-columns:1fr 1fr;gap:0 26px}
+ .ticks-strip .hero-ticks li:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}
+ .ticks-strip .hero-ticks li:nth-child(4){border-top:1px solid var(--line)}
+ .ticks-strip .hero-ticks li:nth-child(n+3){margin-top:6px;padding-top:10px}
+}
+@media(max-width:700px){
+ .home-hero{min-height:0;align-items:flex-end}
+ .home-hero .hero-bg img{object-position:68% 50%}
+ .home-hero::before{background:linear-gradient(180deg,rgba(15,30,21,.08) 0%,rgba(15,30,21,.3) 30%,rgba(15,30,21,.8) 58%,rgba(15,30,21,.92) 100%)}
+ .hero-copy{padding:250px 0 44px}
+ .home-hero .btns a{width:100%}
+ section.kband{min-height:0;align-items:flex-end}
+ .kband-bg img{object-position:55% 50%}
+ .kband::before{background:linear-gradient(180deg,rgba(18,26,20,.05) 0%,rgba(18,26,20,.3) 28%,rgba(18,26,20,.82) 55%,rgba(18,26,20,.93) 100%)}
+ .kband .wrap>div{padding:230px 0 52px}
+ .ticks-strip .hero-ticks li{padding-left:18px}
+}
