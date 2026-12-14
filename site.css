@@ -448,6 +448,8 @@ b,strong{font-weight:600}
 .site-head .logo-svg line[stroke="#1D3B2A"]{stroke-opacity:.4}
 .site-head .logo-svg path[fill="#1D3B2A"]{fill:var(--paper)}
 .site-head .logo-svg path[fill="#6A6760"]{fill:#B9C4BC}
+/* Logo F side curves are paths with their own stroke, so recolour those to cream too */
+.site-head .logo-svg path[stroke="#1D3B2A"]{stroke:var(--paper)}
 .site-nav a{color:var(--paper)}
 .site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .site-nav a[aria-current=page]{border-bottom-color:var(--paper)}
