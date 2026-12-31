@@ -1319,3 +1319,11 @@ body:not(.home) .callout + p{margin-top:22px}
 /* fix: mobile drawer wrap was inheriting the fixed header height, so links overflowed over the page */
 header.nav .mobile-drawer .wrap{height:auto;padding-top:0;padding-bottom:0}
 header.nav .mobile-drawer a.btn{display:flex;align-items:center;justify-content:center;border-bottom:0}
+
+/* managed compliance wording: boundary strapline in the homepage hero */
+body.home .hero-strap{margin:20px 0 0;font-weight:800;font-size:19px;line-height:1.4;color:#2F86C8;letter-spacing:-0.2px}
+body.home .hero-cta-mobile .hero-strap{display:none}
+@media (max-width: 800px){
+  body.home .hero .hero-strap{display:none}
+  body.home .hero-cta-mobile .hero-strap{display:block;flex-basis:100%;text-align:center;margin:6px 0 0;font-size:17px}
+}
