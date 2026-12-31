@@ -1327,3 +1327,5 @@ body.home .hero-cta-mobile .hero-strap{display:none}
   body.home .hero .hero-strap{display:none}
   body.home .hero-cta-mobile .hero-strap{display:block;flex-basis:100%;text-align:center;margin:6px 0 0;font-size:17px}
 }
+/* hero: buttons sit under the intro on mobile, above the illustration */
+@media(max-width:900px){body.home .hero .hero-cta-mobile{justify-content:flex-start;padding:22px 0 8px}body.home .hero .hero-cta-mobile .hero-strap{text-align:left}}
