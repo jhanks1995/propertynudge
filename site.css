@@ -1315,3 +1315,7 @@ body:not(.home) .cta-row{display:flex;gap:14px;flex-wrap:wrap}
 /* polish: specimen & callout button spacing */
 body:not(.home) .specimen{background:#ffffff;border:1px solid #9FD0F2;border-radius:14px}
 body:not(.home) .callout + p{margin-top:22px}
+
+/* fix: mobile drawer wrap was inheriting the fixed header height, so links overflowed over the page */
+header.nav .mobile-drawer .wrap{height:auto;padding-top:0;padding-bottom:0}
+header.nav .mobile-drawer a.btn{display:flex;align-items:center;justify-content:center;border-bottom:0}
